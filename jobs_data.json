@@ -570,21 +570,6 @@
     "TVCS_Qualifying": true
   },
   {
-    "Job_Title": "RECREATION LEADER - Part Time",
-    "Company": "Village Center Community Dev. District",
-    "Estimated_Salary": "Competitive / Direct Operating Benefits",
-    "Location": "The Villages, FL",
-    "Plaza_Location": "Village of Lake Sumter Landing",
-    "Phone": "(352) 674-1905",
-    "Category": "CATEGORY II",
-    "Priority_Tier": 2,
-    "Priority_Label": "Category II (Subcontractor - 2nd Priority)",
-    "Job_Link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c804bf4f-d461-4f38-861c-c50199110eeb&jobId=9202037187515_125",
-    "Description": "Active verified opening with Village Center Community Dev. District.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true
-  },
-  {
     "Job_Title": "STAFF ACCOUNTANT I",
     "Company": "Village Center Community Dev. District",
     "Estimated_Salary": "Competitive / Direct Operating Benefits",
@@ -1110,6 +1095,21 @@
     "TVCS_Qualifying": true
   },
   {
+    "Job_Title": "Weekend Home Health Registered Nurse (RN)",
+    "Company": "Concierge Homecare",
+    "Estimated_Salary": "Competitive / Direct Operating Benefits",
+    "Location": "The Villages, FL",
+    "Plaza_Location": "Laurel Manor Professional Plaza",
+    "Phone": "(352) 435-0101",
+    "Category": "CATEGORY III",
+    "Priority_Tier": 3,
+    "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
+    "Job_Link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ce2f2d73-4f05-4dc0-bee5-c701d2b36516&jobId=9205278240834_33",
+    "Description": "Active verified opening with Concierge Homecare.",
+    "Employment_Type": "Full-Time",
+    "TVCS_Qualifying": true
+  },
+  {
     "Job_Title": "Weekend Licensed Practical Nurse, LPN, Flexible Weekend Schedule",
     "Company": "Concierge Homecare",
     "Estimated_Salary": "Competitive / Direct Operating Benefits",
@@ -1120,6 +1120,21 @@
     "Priority_Tier": 3,
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ce2f2d73-4f05-4dc0-bee5-c701d2b36516&jobId=9205273839074_257",
+    "Description": "Active verified opening with Concierge Homecare.",
+    "Employment_Type": "Full-Time",
+    "TVCS_Qualifying": true
+  },
+  {
+    "Job_Title": "Weekend Virtual Care Nurse",
+    "Company": "Concierge Homecare",
+    "Estimated_Salary": "Competitive / Direct Operating Benefits",
+    "Location": "The Villages, FL",
+    "Plaza_Location": "Laurel Manor Professional Plaza",
+    "Phone": "(352) 435-0101",
+    "Category": "CATEGORY III",
+    "Priority_Tier": 3,
+    "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
+    "Job_Link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ce2f2d73-4f05-4dc0-bee5-c701d2b36516&jobId=9205278310763_3",
     "Description": "Active verified opening with Concierge Homecare.",
     "Employment_Type": "Full-Time",
     "TVCS_Qualifying": true
@@ -1980,21 +1995,6 @@
     "TVCS_Qualifying": true
   },
   {
-    "Job_Title": "Global Banking Onboarding Specialist",
-    "Company": "Seacoast National Bank",
-    "Estimated_Salary": "Competitive Banking Compensation",
-    "Location": "Coral Gables ProBank",
-    "Plaza_Location": "The Villages Commercial Area",
-    "Phone": "(352) 753-6655",
-    "Category": "CATEGORY III",
-    "Priority_Tier": 3,
-    "Priority_Label": "Category III (Commercial Tenant)",
-    "Job_Link": "https://recruiting.ultipro.com/SEA1007SEACO/JobBoard/7851737e-66c7-908f-77e9-6d69f4eb0ead/OpportunityDetail?opportunityId=6dea3f22-fdb6-4520-9739-3cc08c22b5c2",
-    "Description": "Verified banking position with Seacoast National Bank.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true
-  },
-  {
     "Job_Title": "Loan & Deposit Pricing Manager",
     "Company": "Seacoast National Bank",
     "Estimated_Salary": "Competitive Banking Compensation",
@@ -2400,6 +2400,21 @@
     "TVCS_Qualifying": true
   },
   {
+    "Job_Title": "Teller Manager - Palm City/Martin Downs",
+    "Company": "Seacoast National Bank",
+    "Estimated_Salary": "Competitive Banking Compensation",
+    "Location": "Martin Downs",
+    "Plaza_Location": "The Villages Commercial Area",
+    "Phone": "(352) 753-6655",
+    "Category": "CATEGORY III",
+    "Priority_Tier": 3,
+    "Priority_Label": "Category III (Commercial Tenant)",
+    "Job_Link": "https://recruiting.ultipro.com/SEA1007SEACO/JobBoard/7851737e-66c7-908f-77e9-6d69f4eb0ead/OpportunityDetail?opportunityId=5dec237a-bbd4-4ace-a7ac-e93683fcadf2",
+    "Description": "Verified banking position with Seacoast National Bank.",
+    "Employment_Type": "Full-Time",
+    "TVCS_Qualifying": true
+  },
+  {
     "Job_Title": "Travel Client Advisor - Tiffany",
     "Company": "Seacoast National Bank",
     "Estimated_Salary": "Competitive Banking Compensation",
@@ -2670,7 +2685,7 @@
     "TVCS_Qualifying": true
   },
   {
-    "Job_Title": "Home Health Speech Language Pathologist-Per Diem",
+    "Job_Title": "Home Health Registered Nurse-Per Diem",
     "Company": "The Villages Health / CenterWell",
     "Estimated_Salary": "Competitive / Full Benefits",
     "Location": "The Villages, FL",
@@ -2679,7 +2694,7 @@
     "Category": "CATEGORY III",
     "Priority_Tier": 3,
     "Priority_Label": "Category III (Commercial Tenant)",
-    "Job_Link": "https://humana.wd5.myworkdayjobs.com/humana/CenterWell_External_Career_Site/job/The-Villages-FL/Home-Health-Speech-Language-Pathologist-Per-Diem_R-432394",
+    "Job_Link": "https://humana.wd5.myworkdayjobs.com/humana/CenterWell_External_Career_Site/job/The-Villages-FL/Home-Health-Registered-Nurse-Per-Diem_R-439273",
     "Description": "Verified position with The Villages Health / CenterWell.",
     "Employment_Type": "Full-Time",
     "TVCS_Qualifying": true
@@ -2695,21 +2710,6 @@
     "Priority_Tier": 3,
     "Priority_Label": "Category III (Commercial Tenant)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/humana/CenterWell_External_Career_Site/job/The-Villages-FL/Inbound-Contacts-Representative_R-428671-1",
-    "Description": "Verified position with The Villages Health / CenterWell.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true
-  },
-  {
-    "Job_Title": "Inbound Contacts Supervisor",
-    "Company": "The Villages Health / CenterWell",
-    "Estimated_Salary": "Competitive / Full Benefits",
-    "Location": "The Villages, FL",
-    "Plaza_Location": "The Villages Commercial Area",
-    "Phone": "(352) 753-6655",
-    "Category": "CATEGORY III",
-    "Priority_Tier": 3,
-    "Priority_Label": "Category III (Commercial Tenant)",
-    "Job_Link": "https://humana.wd5.myworkdayjobs.com/humana/CenterWell_External_Career_Site/job/The-Villages-FL/Inbound-Contacts-Supervisor_R-434993-1",
     "Description": "Verified position with The Villages Health / CenterWell.",
     "Employment_Type": "Full-Time",
     "TVCS_Qualifying": true
@@ -2955,6 +2955,21 @@
     "TVCS_Qualifying": true
   },
   {
+    "Job_Title": "RN or LPN Clinical Supervisor",
+    "Company": "The Villages Health / CenterWell",
+    "Estimated_Salary": "Competitive / Full Benefits",
+    "Location": "The Villages, FL",
+    "Plaza_Location": "The Villages Commercial Area",
+    "Phone": "(352) 753-6655",
+    "Category": "CATEGORY III",
+    "Priority_Tier": 3,
+    "Priority_Label": "Category III (Commercial Tenant)",
+    "Job_Link": "https://humana.wd5.myworkdayjobs.com/humana/CenterWell_External_Career_Site/job/The-Villages-FL/RN-or-LPN-Clinical-Supervisor_R-439036",
+    "Description": "Verified position with The Villages Health / CenterWell.",
+    "Employment_Type": "Full-Time",
+    "TVCS_Qualifying": true
+  },
+  {
     "Job_Title": "Referral and Scheduling Coordinator",
     "Company": "The Villages Health / CenterWell",
     "Estimated_Salary": "Competitive / Full Benefits",
@@ -3160,6 +3175,21 @@
     "Priority_Tier": 3,
     "Priority_Label": "Category III (Commercial Tenant)",
     "Job_Link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ea774d00-96ec-4432-b137-9f604cbb5c8e&jobId=9201586060846_1",
+    "Description": "Active verified opening with The Villages Operating Entities.",
+    "Employment_Type": "Full-Time",
+    "TVCS_Qualifying": true
+  },
+  {
+    "Job_Title": "Senior Accountant",
+    "Company": "The Villages Operating Entities",
+    "Estimated_Salary": "Competitive / Direct Operating Benefits",
+    "Location": "The Villages, FL",
+    "Plaza_Location": "The Villages Commercial Area",
+    "Phone": "(352) 753-6655",
+    "Category": "CATEGORY III",
+    "Priority_Tier": 3,
+    "Priority_Label": "Category III (Commercial Tenant)",
+    "Job_Link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ea774d00-96ec-4432-b137-9f604cbb5c8e&jobId=9201622585022_8",
     "Description": "Active verified opening with The Villages Operating Entities.",
     "Employment_Type": "Full-Time",
     "TVCS_Qualifying": true
