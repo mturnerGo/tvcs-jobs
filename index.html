@@ -541,6 +541,14 @@
             text-align: center;
         }
 
+        .salary-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem;
+            margin-bottom: 1.15rem;
+        }
+
         .salary-badge {
             font-size: 0.85rem;
             font-weight: 700;
@@ -549,9 +557,39 @@
             align-items: center;
             gap: 0.4rem;
             background: #ecfdf5;
-            padding: 0.35rem 0.75rem;
+            border: 1px solid #a7f3d0;
+            padding: 0.35rem 0.7rem;
             border-radius: 6px;
-            margin-bottom: 1.15rem;
+        }
+
+        .salary-badge.is-benchmark {
+            color: #1e40af;
+            background: #eff6ff;
+            border-color: #bfdbfe;
+        }
+
+        .salary-source-pill {
+            font-size: 0.71rem;
+            font-weight: 700;
+            padding: 0.24rem 0.55rem;
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            letter-spacing: 0.01em;
+            cursor: help;
+        }
+
+        .salary-source-posted {
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid #86efac;
+        }
+
+        .salary-source-market {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
         }
 
         .card-actions {
@@ -1286,6 +1324,24 @@
                     <!-- Employer Filter -->
                     <select id="employerFilter" class="filter-select" onchange="applyFilters()">
                         <option value="ALL">All Approved Employers</option>
+                    </select>
+
+                    <!-- Pay Range Filter -->
+                    <select id="payFilter" class="filter-select" onchange="applyFilters()">
+                        <option value="ALL">Any Pay Range</option>
+                        <option value="POSTED">Employer Posted Pay Only</option>
+                        <option value="40000">$40,000+ / yr (~$19+/hr)</option>
+                        <option value="60000">$60,000+ / yr (~$29+/hr)</option>
+                        <option value="80000">$80,000+ / yr (~$38+/hr)</option>
+                        <option value="100000">$100,000+ / yr</option>
+                    </select>
+
+                    <!-- Sort Order -->
+                    <select id="sortOrder" class="filter-select" onchange="applyFilters()">
+                        <option value="DEFAULT">Sort: TVCS Priority</option>
+                        <option value="PAY_HIGH">Sort: Highest Pay First</option>
+                        <option value="PAY_LOW">Sort: Lowest Pay First</option>
+                        <option value="COMPANY">Sort: Company (A–Z)</option>
                     </select>
                 </div>
 
@@ -2168,7 +2224,16 @@
             });
         }
 
-        function updateTabCounters(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal) {
+        function matchesPayFilter(job, payVal) {
+            if (!payVal || payVal === 'ALL') return true;
+            if (payVal === 'POSTED') return job.Salary_Badge_Type === 'posted';
+            const minThreshold = parseInt(payVal, 10);
+            if (isNaN(minThreshold)) return true;
+            const jobPay = job.Salary_Max || job.Salary_Median || job.Salary_Min || 0;
+            return jobPay >= minThreshold;
+        }
+
+        function updateTabCounters(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal, payVal) {
             const jobsPool = (currentTab !== 'saved' && resumeMatchedJobs) ? resumeMatchedJobs : allJobs;
             // Count matching active jobs
             const matchingJobsCount = jobsPool.filter(job => {
@@ -2176,8 +2241,9 @@
                 if (categoryVal !== 'ALL' && job.Category !== categoryVal) return false;
                 if (plazaVal !== 'ALL' && job.Plaza_Location !== plazaVal) return false;
                 if (employerVal !== 'ALL' && job.Company !== employerVal) return false;
+                if (!matchesPayFilter(job, payVal)) return false;
                 if (searchVal) {
-                    const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Description || ''}`.toLowerCase();
+                    const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Estimated_Salary || ''} ${job.Salary_Source || ''} ${job.Description || ''}`.toLowerCase();
                     return matchText.includes(searchVal);
                 }
                 return true;
@@ -2209,8 +2275,9 @@
                 if (categoryVal !== 'ALL' && job.Category !== categoryVal) return false;
                 if (plazaVal !== 'ALL' && job.Plaza_Location !== plazaVal) return false;
                 if (employerVal !== 'ALL' && job.Company !== employerVal) return false;
+                if (!matchesPayFilter(job, payVal)) return false;
                 if (searchVal) {
-                    const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Description || ''}`.toLowerCase();
+                    const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Estimated_Salary || ''} ${job.Salary_Source || ''} ${job.Description || ''}`.toLowerCase();
                     return matchText.includes(searchVal);
                 }
                 return true;
@@ -2246,48 +2313,62 @@
             const categoryVal = document.getElementById('categoryFilter').value;
             const plazaVal = document.getElementById('plazaFilter').value;
             const employerVal = document.getElementById('employerFilter').value;
+            const payVal = document.getElementById('payFilter') ? document.getElementById('payFilter').value : 'ALL';
+            const sortVal = document.getElementById('sortOrder') ? document.getElementById('sortOrder').value : 'DEFAULT';
 
             // Dynamically update all tab badges on every filter/search change
-            updateTabCounters(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal);
+            updateTabCounters(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal, payVal);
 
-            renderCurrentView(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal);
+            renderCurrentView(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal, payVal, sortVal);
         }
 
-        function renderCurrentView(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal) {
+        function renderCurrentView(searchVal, qualifyingOnly, activelyHiringOnly, categoryVal, plazaVal, employerVal, payVal, sortVal) {
             searchVal = searchVal !== undefined ? searchVal : document.getElementById('searchInput').value.trim().toLowerCase();
             qualifyingOnly = qualifyingOnly !== undefined ? qualifyingOnly : document.getElementById('qualifyingOnlyCheck').checked;
             activelyHiringOnly = activelyHiringOnly !== undefined ? activelyHiringOnly : document.getElementById('activelyHiringCheck').checked;
             categoryVal = categoryVal || document.getElementById('categoryFilter').value;
             plazaVal = plazaVal || document.getElementById('plazaFilter').value;
             employerVal = employerVal || document.getElementById('employerFilter').value;
+            payVal = payVal || (document.getElementById('payFilter') ? document.getElementById('payFilter').value : 'ALL');
+            sortVal = sortVal || (document.getElementById('sortOrder') ? document.getElementById('sortOrder').value : 'DEFAULT');
 
             if (currentTab === 'jobs') {
-                renderJobs(searchVal, qualifyingOnly, categoryVal, plazaVal, employerVal, false);
+                renderJobs(searchVal, qualifyingOnly, categoryVal, plazaVal, employerVal, false, payVal, sortVal);
             } else if (currentTab === 'employers') {
                 renderEmployers(searchVal, activelyHiringOnly, categoryVal, plazaVal, employerVal);
             } else if (currentTab === 'saved') {
-                renderJobs(searchVal, qualifyingOnly, categoryVal, plazaVal, employerVal, true);
+                renderJobs(searchVal, qualifyingOnly, categoryVal, plazaVal, employerVal, true, payVal, sortVal);
             }
         }
 
-        function renderJobs(searchVal, qualifyingOnly, categoryVal, plazaVal, employerVal, savedOnly = false) {
+        function renderJobs(searchVal, qualifyingOnly, categoryVal, plazaVal, employerVal, savedOnly = false, payVal = 'ALL', sortVal = 'DEFAULT') {
             const container = savedOnly ? document.getElementById('savedView') : document.getElementById('jobsView');
             const jobsPool = (!savedOnly && resumeMatchedJobs) ? resumeMatchedJobs : allJobs;
 
-            const filtered = jobsPool.filter(job => {
+            let filtered = jobsPool.filter(job => {
                 const jobId = job.Job_Link || (job.Job_Title + job.Company);
                 if (savedOnly && !savedJobIds.has(jobId)) return false;
                 if (qualifyingOnly && job.Employment_Type !== 'Full-Time') return false;
                 if (categoryVal !== 'ALL' && job.Category !== categoryVal) return false;
                 if (plazaVal !== 'ALL' && job.Plaza_Location !== plazaVal) return false;
                 if (employerVal !== 'ALL' && job.Company !== employerVal) return false;
+                if (!matchesPayFilter(job, payVal)) return false;
 
                 if (searchVal) {
-                    const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Description || ''}`.toLowerCase();
+                    const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Estimated_Salary || ''} ${job.Salary_Source || ''} ${job.Description || ''}`.toLowerCase();
                     return matchText.includes(searchVal);
                 }
                 return true;
             });
+
+            // Apply sorting if selected (preserve resume match score order when DEFAULT)
+            if (sortVal === 'PAY_HIGH') {
+                filtered = [...filtered].sort((a, b) => (b.Salary_Median || b.Salary_Max || 0) - (a.Salary_Median || a.Salary_Max || 0));
+            } else if (sortVal === 'PAY_LOW') {
+                filtered = [...filtered].sort((a, b) => (a.Salary_Min || a.Salary_Median || 9999999) - (b.Salary_Min || b.Salary_Median || 9999999));
+            } else if (sortVal === 'COMPANY') {
+                filtered = [...filtered].sort((a, b) => (a.Company || '').localeCompare(b.Company || ''));
+            }
 
             const totalItems = filtered.length;
             const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE) || 1;
@@ -2389,8 +2470,16 @@
                                 ` : ''}
                             </div>
 
-                            <div class="salary-badge">
-                                <i class="fa-solid fa-wallet"></i> ${escapeHtml(job.Estimated_Salary || 'Full-Time Eligible')}
+                            <div class="salary-wrap">
+                                <div class="salary-badge ${job.Salary_Badge_Type === 'posted' ? '' : 'is-benchmark'}" title="${escapeAttr(job.Salary_Occupation || 'Verified pay range')}">
+                                    <i class="fa-solid fa-wallet"></i> ${escapeHtml(job.Estimated_Salary || 'Market Rate')}
+                                </div>
+                                ${job.Salary_Source ? `
+                                    <span class="salary-source-pill ${job.Salary_Badge_Type === 'posted' ? 'salary-source-posted' : 'salary-source-market'}" title="${escapeAttr(job.Salary_Occupation || job.Salary_Source)}">
+                                        <i class="fa-solid ${job.Salary_Badge_Type === 'posted' ? 'fa-circle-check' : 'fa-chart-column'}"></i>
+                                        ${escapeHtml(job.Salary_Source)}
+                                    </span>
+                                ` : ''}
                             </div>
                         </div>
 

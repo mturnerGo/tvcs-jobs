@@ -8,10 +8,10 @@ Live Deployment: [https://mturnergo.github.io/tvcs-jobs/](https://mturnergo.gith
 
 ## What Sets This Engine Apart
 
-1. **570+ Verified, Real Active Postings (No Spam, No Fake Search Links)**:
+1. **500+ Verified, Strictly Local Active Postings (No Spam, No Fake Search Links, Zero Out-of-Area Junk)**:
    - Sourced directly from official enterprise ATS endpoints:
-     - **iCIMS REST API** (UF Health The Villages Hospital — 316+ openings)
-     - **UKG Pro / UltiPro** (Seacoast National Bank — 69+ openings)
+     - **iCIMS REST API** (UF Health The Villages Hospital)
+     - **UKG Pro / UltiPro** (Seacoast National Bank — local Villages & CFB branches)
      - **Workday CXS API** (The Villages Health / CenterWell, Florida Cancer Specialists, Target Rolling Acres Plaza, Massey Services)
      - **TalentBrew / Radancy Driver** (AT&T Lake Sumter Landing & Brownwood)
      - **ADP Workforce Now API** (The Villages Charter School, The Villages Operating Entities, VCCDD, Concierge Homecare)
@@ -20,11 +20,16 @@ Live Deployment: [https://mturnergo.github.io/tvcs-jobs/](https://mturnergo.gith
      - **Greenhouse Board API** (Toojay's Gourmet Deli — Lake Sumter Landing & Brownwood)
      - **Paylocity State Parser** (Oak & Stone Eastport)
      - **Dayforce HCM Headless Driver** (Down To Earth Landscaping & Golf Operations)
-2. **Universal Autonomous Harvester (HiringCafe-Style Ingestion)**:
+2. **100% Pay Range Coverage — Multi-Tier Salary Intelligence (`engine/salary_engine.py`)**:
+   - **Tier 1 (Employer Posted)**: Extracts exact published pay ranges straight from live ATS requisitions (AT&T, CenterWell, City of Wildwood, Sumter County BOCC, Massey Services, VCCDD, Concierge Homecare).
+   - **Tier 2 (U.S. BLS OEWS 2025 — Wildwood–The Villages, FL MSA `48680`)**: Official local 25th–75th percentile hourly & annual wages for 85 exact SOC occupations, with automatic Florida Statewide fallback.
+   - **Tier 3 (Levels.fyi Live MCP Benchmarks)**: Live compensation lookup via `https://mcp.levels.fyi/` for Central Florida (`orlando-daytona-bch-melbrn-area`) across 21+ job families.
+   - Includes interactive **Pay Range Filters** (`Employer Posted Pay Only`, `$40K+`, `$60K+`, `$80K+`, `$100K+`) and **Salary Sorting** (`Highest Pay First` / `Lowest Pay First`).
+3. **Universal Autonomous Harvester (HiringCafe-Style Ingestion)**:
    - Evaluates any company website automatically: detects underlying ATS engines, extracts Schema.org `JobPosting` JSON-LD structured data, applies geographic boundary filters for The Villages and surrounding municipalities, and categorizes jobs without custom code.
-3. **Dedicated TVCS Admission Qualification Filtering**:
+4. **Dedicated TVCS Admission Qualification Filtering**:
    - **Priority Tier Badges**: Visual indicators highlighting Category I (1st lottery priority), Category II (Subcontractors - 2nd priority), Category III (Commercial plaza tenants), and Category IV (Approved vendors).
-4. **Complete 785 Qualifying Employers Directory**:
+5. **Complete 785 Qualifying Employers Directory**:
    - Searchable directory of all 785 certified businesses across Lake Sumter Landing, Brownwood Paddock Square, Spanish Springs, Middleton Downtown, Magnolia Plaza, Sawgrass Grove, and Pinellas Plaza.
    - Shows active opening counts per company and provides direct links to each business's official career portal or contact page.
 

@@ -3,15 +3,20 @@ Universal ATS Protocol Drivers
 ------------------------------
 Standardized API fetchers for common applicant tracking systems:
 - iCIMS / Jibe REST API
-- Workday CXS JSON API
-- ADP Workforce Now Public API
-- NEOGOV GovernmentJobs API
+- Workday CXS JSON API (with concurrent detail pay extraction)
+- ADP Workforce Now Public API (with payGradeRange + detail pay extraction)
+- NEOGOV GovernmentJobs API (with posted public salary extraction)
 - ClearCompany REST API
-- UltiPro / UKG Pro Public Board
+- UltiPro / UKG Pro Public Board (with local Villages/CFB branch geofencing)
 - Workstream ATS API
 - Dayforce HCM Headless Scraper
+- Greenhouse Board JSON API (with description pay extraction)
+- Paylocity Job Board Parser
+- Schema.org Universal JobPosting Driver
+- TalentBrew / Radancy Driver (with live detail pay extraction)
 """
 
+import concurrent.futures
 import urllib.request
 import urllib.parse
 import ssl
@@ -19,11 +24,14 @@ import json
 import re
 from bs4 import BeautifulSoup
 
+from engine.salary_engine import parse_posted_salary_from_text, parse_adp_pay_grade
+
 SSL_CTX = ssl._create_unverified_context()
 DEFAULT_HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
     'Accept': 'application/json, text/plain, */*'
 }
+
 
 def fetch_json(url, data=None, headers=None, timeout=12):
     hdrs = DEFAULT_HEADERS.copy()
@@ -32,6 +40,13 @@ def fetch_json(url, data=None, headers=None, timeout=12):
     req = urllib.request.Request(url, data=data, headers=hdrs)
     with urllib.request.urlopen(req, context=SSL_CTX, timeout=timeout) as resp:
         return json.loads(resp.read().decode('utf-8', errors='ignore'))
+
+
+def _apply_posted_salary(job_dict, posted_info):
+    if posted_info:
+        job_dict.update(posted_info)
+    return job_dict
+
 
 # 1. iCIMS / Jibe Driver (e.g. UF Health)
 def driver_icims_jibe(feed):
@@ -46,7 +61,7 @@ def driver_icims_jibe(feed):
         qs = urllib.parse.urlencode(query_params)
         full_url = f"{base_url}?{qs}"
         try:
-            data = fetch_json(full_url)
+            data = fetch_json(full_url, timeout=12)
             results = data.get('jobs', [])
             if not results:
                 break
@@ -61,15 +76,25 @@ def driver_icims_jibe(feed):
                 loc_str = f"{city}, {state}" if city else "The Villages, FL"
                 emp_type = d.get('employment_type', 'Full-Time')
 
-                jobs.append({
+                # Check native salary fields or description
+                posted = None
+                sal_min = d.get('salary_min_value')
+                sal_max = d.get('salary_max_value')
+                if sal_min and sal_max:
+                    posted = parse_posted_salary_from_text(f"${sal_min} - ${sal_max}")
+                if not posted:
+                    posted = parse_posted_salary_from_text(d.get('description', ''))
+
+                job = {
                     "Job_Title": title.strip(),
                     "Company": company,
-                    "Estimated_Salary": "Competitive / Direct Benefits",
+                    "Estimated_Salary": "",
                     "Location": loc_str,
                     "Job_Link": apply_url,
                     "Description": f"Active verified healthcare requisition with {company}.",
                     "Employment_Type": emp_type
-                })
+                }
+                jobs.append(_apply_posted_salary(job, posted))
             total = data.get('totalCount', 0)
             if len(jobs) >= total or len(results) < params.get('limit', 100):
                 break
@@ -78,7 +103,8 @@ def driver_icims_jibe(feed):
             break
     return jobs
 
-# 2. Workday CXS Driver (e.g. CenterWell / The Villages Health)
+
+# 2. Workday CXS Driver (e.g. CenterWell / The Villages Health, FCS, Target, Massey)
 def driver_workday_cxs(feed):
     jobs = []
     base_url = feed.get('base_url')
@@ -86,11 +112,12 @@ def driver_workday_cxs(feed):
         tenant = feed['tenant']
         site = feed['site']
         base_url = f"https://{tenant}.wd1.myworkdayjobs.com/wday/cxs/{tenant}/{site}"
-    
+
     jobs_url = f"{base_url}/jobs"
     queries = feed.get('search_queries', [feed.get('search_text', 'The Villages')])
     company = feed['company']
     seen_paths = set()
+    pending = []
 
     for q in queries:
         offset = 0
@@ -118,7 +145,7 @@ def driver_workday_cxs(feed):
                     seen_paths.add(ext)
                     loc = p.get('locationsText', 'The Villages, FL')
                     loc_lower = loc.lower()
-                    if 'bangalore' in loc_lower or 'india' in loc_lower:
+                    if any(bad in loc_lower for bad in ['bangalore', 'bengaluru', 'india', 'philippines', 'davao']):
                         continue
                     filter_kws = feed.get('filter_keywords')
                     if filter_kws and not any(k in loc_lower for k in filter_kws):
@@ -126,15 +153,15 @@ def driver_workday_cxs(feed):
                     clean_base = base_url.replace('/wday/cxs', '')
                     job_url = f"{clean_base}{ext}"
 
-                    jobs.append({
+                    pending.append((ext, {
                         "Job_Title": title.strip(),
                         "Company": company,
-                        "Estimated_Salary": "Competitive / Full Benefits",
+                        "Estimated_Salary": "",
                         "Location": loc,
                         "Job_Link": job_url,
                         "Description": f"Verified position with {company}.",
                         "Employment_Type": "Full-Time"
-                    })
+                    }))
                 total = data.get('total', 0)
                 offset += limit
                 if offset >= total or len(postings) < limit:
@@ -142,9 +169,33 @@ def driver_workday_cxs(feed):
             except Exception as e:
                 print(f"[Workday] Error for {company} (query: {q}): {e}")
                 break
+
+    # Concurrently fetch Workday job detail JSONs to pull employer-posted salary ranges
+    def _enrich_workday_detail(item):
+        ext, job = item
+        try:
+            det = fetch_json(f"{base_url}{ext}", timeout=8)
+            info = det.get('jobPostingInfo', {})
+            desc = info.get('jobDescription', '')
+            posted = parse_posted_salary_from_text(desc)
+            if posted:
+                job.update(posted)
+            # Capture employment type if available
+            time_type = info.get('timeType')
+            if time_type:
+                job['Employment_Type'] = time_type
+        except Exception:
+            pass
+        return job
+
+    if pending:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+            jobs = list(ex.map(_enrich_workday_detail, pending))
+
     return jobs
 
-# 3. ADP Workforce Now Driver (e.g. TVCS, The Villages, VCCDD)
+
+# 3. ADP Workforce Now Driver (e.g. TVCS, The Villages, VCCDD, Concierge Homecare)
 def driver_adp_wfn(feed):
     jobs = []
     cid = feed['cid']
@@ -154,25 +205,51 @@ def driver_adp_wfn(feed):
     try:
         data = fetch_json(api_url)
         reqs = data.get('jobRequisitions', [])
+        pending = []
         for r in reqs:
             title = r.get('requisitionTitle', '').strip()
             item_id = r.get('itemID', '')
             if not title or not item_id:
                 continue
             apply_link = f"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid={cid}&jobId={item_id}"
-            
-            jobs.append({
+            job = {
                 "Job_Title": title,
                 "Company": company,
-                "Estimated_Salary": "Competitive / Direct Operating Benefits",
+                "Estimated_Salary": "",
                 "Location": "The Villages, FL",
                 "Job_Link": apply_link,
                 "Description": f"Active verified opening with {company}.",
                 "Employment_Type": "Full-Time"
-            })
+            }
+            posted = parse_adp_pay_grade(r.get('payGradeRange'))
+            if posted:
+                job.update(posted)
+            pending.append((item_id, job))
+
+        # Fetch detail descriptions for any ADP requisitions without payGradeRange
+        def _enrich_adp_detail(item):
+            item_id, job = item
+            if job.get('Salary_Badge_Type') == 'posted':
+                return job
+            try:
+                det_url = f"https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions/{item_id}?cid={cid}"
+                det = fetch_json(det_url, timeout=8)
+                posted = parse_adp_pay_grade(det.get('payGradeRange'))
+                if not posted:
+                    posted = parse_posted_salary_from_text(det.get('requisitionDescription', ''))
+                if posted:
+                    job.update(posted)
+            except Exception:
+                pass
+            return job
+
+        if pending:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+                jobs = list(ex.map(_enrich_adp_detail, pending))
     except Exception as e:
         print(f"[ADP] Error for {company}: {e}")
     return jobs
+
 
 # 4. NEOGOV Driver (e.g. City of Wildwood, Lake-Sumter State College, Sumter County)
 def driver_neogov(feed):
@@ -180,7 +257,7 @@ def driver_neogov(feed):
     agency_id = feed['agency']
     company = feed['company']
     url = f"https://www.governmentjobs.com/careers/home/index?agency={agency_id}&sort=PositionTitle&isDescendingSort=false"
-    
+
     gov_headers = DEFAULT_HEADERS.copy()
     gov_headers['X-Requested-With'] = 'XMLHttpRequest'
 
@@ -191,7 +268,7 @@ def driver_neogov(feed):
             soup = BeautifulSoup(content, 'html.parser')
             rows = soup.select('li.list-item, tr.job-table-row, li.job-details-list-item')
             seen_links = set()
-            
+
             for r in rows:
                 link_el = r.select_one('a.item-details-link, a.job-details-link, a[href*="/jobs/"]')
                 if not link_el:
@@ -203,21 +280,25 @@ def driver_neogov(feed):
                 if href in seen_links or not title:
                     continue
                 seen_links.add(href)
-                salary_el = r.select_one('.job-item-salary, .salary, span[class*="salary"]')
-                salary = salary_el.get_text(strip=True) if salary_el else "Competitive / Public Retirement"
 
-                jobs.append({
+                # Extract exact posted government salary from row text
+                row_text = " ".join(r.stripped_strings)
+                posted = parse_posted_salary_from_text(row_text)
+
+                job = {
                     "Job_Title": title,
                     "Company": company,
-                    "Estimated_Salary": salary,
+                    "Estimated_Salary": "",
                     "Location": "The Villages / Sumter County, FL",
                     "Job_Link": href,
                     "Description": f"Public sector position with {company}.",
                     "Employment_Type": "Full-Time"
-                })
+                }
+                jobs.append(_apply_posted_salary(job, posted))
     except Exception as e:
         print(f"[NEOGOV] Error for {company}: {e}")
     return jobs
+
 
 # 5. ClearCompany Driver (e.g. FMK Hospitality Group)
 def driver_clearcompany_api(feed):
@@ -239,21 +320,41 @@ def driver_clearcompany_api(feed):
             state = j.get('state') or 'FL'
             loc_str = f"{city}, {state}" if city else "The Villages, FL"
             apply_url = f"{apply_base}/{jid}/apply"
+            posted = parse_posted_salary_from_text(j.get('description', '') or '')
 
-            jobs.append({
+            job = {
                 "Job_Title": title.strip(),
                 "Company": company,
-                "Estimated_Salary": "$15 - $26/hr or Commensurate with Experience",
+                "Estimated_Salary": "",
                 "Location": loc_str,
                 "Job_Link": apply_url,
                 "Description": f"Active verified opening with {company}. Hospitality & dining partner in The Villages town squares and country clubs.",
                 "Employment_Type": "Full-Time"
-            })
+            }
+            jobs.append(_apply_posted_salary(job, posted))
     except Exception as e:
         print(f"[ClearCompany] Error for {company}: {e}")
     return jobs
 
+
 # 6. UltiPro / UKG Pro Board Driver (e.g. Seacoast National Bank)
+SEACOAST_LOCAL_ALLOW = [
+    'villages', 'cfb', 'eastport', 'lake sumter', 'spanish springs',
+    'spanish plaines', 'magnolia plaza', 'lake deaton', 'pinellas',
+    'brownwood', 'lady lake', 'wildwood', 'leesburg', 'fruitland park',
+    'oxford', 'sumter', 'flexible location', 'remote'
+]
+SEACOAST_BLOCK_LOCS = [
+    'woodstock', 'atlanta', 'georgia', ', ga', 'brickell', 'boca raton',
+    'ft lauderdale', 'fort lauderdale', 'jacksonville', 'st pete', 'st. petersburg',
+    'vero beach', 'stuart', 'naples', 'ft. myers', 'okeechobee', 'bradenton',
+    'sarasota', 'boynton beach', 'chiefland', 'williston', 'bronson', 'sebring',
+    'melbourne', 'brevard', 'tampa', 'belleair', 'broward', 'south florida',
+    'sanford', 'winter park', 'mt dora', 'mount dora', 'downtown orlando',
+    'gatlin', 'ocala', 'wedgewood'
+]
+
+
 def driver_ultipro_board(feed):
     jobs = []
     tenant = feed['tenant']
@@ -271,16 +372,23 @@ def driver_ultipro_board(feed):
             if not title or not op_id:
                 continue
             job_url = f"https://recruiting.ultipro.com/{tenant}/JobBoard/{board}/OpportunityDetail?opportunityId={op_id}"
-            loc = "The Villages, FL"
+            loc = ""
             locations = o.get('Locations', [])
             if locations:
-                loc = locations[0].get('LocalizedDescription', loc)
+                loc = locations[0].get('LocalizedDescription') or locations[0].get('LocalizedName') or ""
+
+            # Filter out non-Villages branches (GA, South FL, Jacksonville, Tampa, etc.)
+            combined_loc = f"{title} {loc}".lower()
+            if any(b in combined_loc for b in SEACOAST_BLOCK_LOCS) and 'the villages' not in combined_loc:
+                continue
+            if loc and not any(a in combined_loc for a in SEACOAST_LOCAL_ALLOW):
+                continue
 
             jobs.append({
                 "Job_Title": title.strip(),
                 "Company": company,
-                "Estimated_Salary": "Competitive Banking Compensation",
-                "Location": loc,
+                "Estimated_Salary": "",
+                "Location": loc or "The Villages, FL",
                 "Job_Link": job_url,
                 "Description": f"Verified banking position with {company}.",
                 "Employment_Type": "Full-Time"
@@ -288,6 +396,7 @@ def driver_ultipro_board(feed):
     except Exception as e:
         print(f"[UltiPro] Error for {company}: {e}")
     return jobs
+
 
 # 7. Workstream ATS Driver (e.g. 4 Rivers Smokehouse)
 def driver_workstream(feed):
@@ -310,7 +419,7 @@ def driver_workstream(feed):
                         jobs.append({
                             "Job_Title": title.strip(),
                             "Company": company,
-                            "Estimated_Salary": "$14 - $22/hr",
+                            "Estimated_Salary": "",
                             "Location": "Middleton / The Villages, FL",
                             "Job_Link": urllib.parse.urljoin("https://www.workstream.us", h),
                             "Description": f"Active restaurant position with {company}.",
@@ -319,6 +428,7 @@ def driver_workstream(feed):
     except Exception as e:
         print(f"[Workstream] Error for {company}: {e}")
     return jobs
+
 
 # 8. Dayforce HCM Driver via Playwright (e.g. Down To Earth Landscaping)
 def driver_dayforce_playwright(feed):
@@ -343,7 +453,7 @@ def driver_dayforce_playwright(feed):
                     jobs.append({
                         "Job_Title": text.strip(),
                         "Company": company,
-                        "Estimated_Salary": "$16 - $28/hr or Salary (DOE)",
+                        "Estimated_Salary": "",
                         "Location": "The Villages, FL",
                         "Job_Link": urllib.parse.urljoin("https://jobs.dayforcehcm.com", href),
                         "Description": f"Active landscaping & golf operations position with {company}.",
@@ -354,42 +464,45 @@ def driver_dayforce_playwright(feed):
         print(f"[Dayforce] Error for {company}: {e}")
     return jobs
 
+
 # 9. Greenhouse Board JSON API Driver (e.g. Toojay's Gourmet Deli)
 def driver_greenhouse(feed):
     jobs = []
     board = feed['board']
     company = feed['company']
-    url = f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs"
-    
+    url = f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true"
+
     try:
         data = fetch_json(url)
         results = data.get('jobs', [])
         filter_locations = feed.get('filter_locations', ['villages', 'wildwood', 'lady lake', 'sumter', 'lake county'])
-        
+
         for item in results:
             loc = item.get('location', {}).get('name', '')
-            # If location matches or no location filter specified
             if filter_locations:
                 loc_lower = loc.lower()
                 if not any(k in loc_lower for k in filter_locations):
                     continue
-            
+
             title = item.get('title')
             if not title:
                 continue
-            
-            jobs.append({
+
+            posted = parse_posted_salary_from_text(item.get('content', '') or '')
+            job = {
                 "Job_Title": title.strip(),
                 "Company": company,
-                "Estimated_Salary": "$15 - $25/hr or Salary (DOE)",
+                "Estimated_Salary": "",
                 "Location": loc or "The Villages, FL",
                 "Job_Link": item.get('absolute_url') or f"https://boards.greenhouse.io/{board}",
                 "Description": f"Active position with {company}.",
                 "Employment_Type": "Full-Time"
-            })
+            }
+            jobs.append(_apply_posted_salary(job, posted))
     except Exception as e:
         print(f"[Greenhouse] Error for {company}: {e}")
     return jobs
+
 
 # 10. Paylocity Job Board Driver (e.g. Oak & Stone, Sonny's BBQ)
 def driver_paylocity(feed):
@@ -416,7 +529,7 @@ def driver_paylocity(feed):
                         state = loc_dict.get('State', 'FL')
                         addr = loc_dict.get('Address', '')
                         full_loc = f"{city}, {state}".strip(", ")
-                        
+
                         if filter_locations:
                             search_target = f"{city} {addr} {loc_dict.get('Name', '')}".lower()
                             if not any(k in search_target for k in filter_locations):
@@ -426,7 +539,7 @@ def driver_paylocity(feed):
                         jobs.append({
                             "Job_Title": title.strip(),
                             "Company": company,
-                            "Estimated_Salary": "$16 - $26/hr or Salary (DOE)",
+                            "Estimated_Salary": "",
                             "Location": full_loc or "The Villages, FL",
                             "Job_Link": job_url,
                             "Description": f"Active position with {company}.",
@@ -437,6 +550,7 @@ def driver_paylocity(feed):
     except Exception as e:
         print(f"[Paylocity] Error for {company}: {e}")
     return jobs
+
 
 # 11. Schema.org Universal JobPosting Driver
 def driver_schema_org(feed):
@@ -450,7 +564,7 @@ def driver_schema_org(feed):
         html = urllib.request.urlopen(req, context=SSL_CTX, timeout=12).read().decode('utf-8', errors='ignore')
         soup = BeautifulSoup(html, 'html.parser')
         scripts = soup.find_all('script', type='application/ld+json')
-        
+
         for s in scripts:
             try:
                 raw = s.string or s.text
@@ -471,7 +585,7 @@ def driver_schema_org(feed):
                                 loc_str = f"{addr.get('addressLocality', '')} {addr.get('addressRegion', '')}".strip()
                             elif isinstance(addr, str):
                                 loc_str = addr
-                        
+
                         if filter_locations and loc_str:
                             if not any(k in loc_str.lower() for k in filter_locations):
                                 continue
@@ -479,21 +593,24 @@ def driver_schema_org(feed):
                         job_url = it.get('url') or url
                         if not job_url.startswith('http'):
                             job_url = urllib.parse.urljoin(url, job_url)
-                        
-                        jobs.append({
+
+                        posted = parse_posted_salary_from_text(it.get('description', '') or '')
+                        job = {
                             "Job_Title": title.strip(),
                             "Company": company,
-                            "Estimated_Salary": "$18 - $30/hr or Salary (DOE)",
+                            "Estimated_Salary": "",
                             "Location": loc_str or "The Villages, FL",
                             "Job_Link": job_url,
                             "Description": (it.get('description') or f"Active position with {company}.")[:300],
                             "Employment_Type": "Full-Time"
-                        })
+                        }
+                        jobs.append(_apply_posted_salary(job, posted))
             except Exception:
                 pass
     except Exception as e:
         print(f"[Schema.org] Error for {company}: {e}")
     return jobs
+
 
 # 12. TalentBrew / Radancy Driver (e.g. AT&T, Chili's)
 def driver_talentbrew(feed):
@@ -505,6 +622,7 @@ def driver_talentbrew(feed):
     filter_keywords = feed.get('filter_keywords', ['lady lake', 'leesburg', 'villages', 'wildwood', 'sumter'])
 
     seen_links = set()
+    pending = []
     for loc in locations:
         loc_encoded = urllib.parse.quote(loc)
         url = f"{base_url}/search-jobs/{loc_encoded}/{org_id}/1"
@@ -526,10 +644,10 @@ def driver_talentbrew(feed):
                         if title:
                             seen_links.add(h)
                             full_url = urllib.parse.urljoin(base_url, h)
-                            jobs.append({
+                            pending.append({
                                 "Job_Title": title,
                                 "Company": company,
-                                "Estimated_Salary": "$45,000 - $65,000/yr (DOE + Commission)",
+                                "Estimated_Salary": "",
                                 "Location": loc_text or "The Villages / Lady Lake, FL",
                                 "Job_Link": full_url,
                                 "Description": f"Active telecommunications sales position with {company}.",
@@ -537,7 +655,25 @@ def driver_talentbrew(feed):
                             })
         except Exception as e:
             print(f"[TalentBrew] Error for {company}: {e}")
+
+    # Fetch live job detail page to extract AT&T's employer-posted pay range
+    def _enrich_tb_detail(job):
+        try:
+            req = urllib.request.Request(job['Job_Link'], headers=DEFAULT_HEADERS)
+            html = urllib.request.urlopen(req, context=SSL_CTX, timeout=10).read().decode('utf-8', errors='ignore')
+            posted = parse_posted_salary_from_text(html)
+            if posted:
+                job.update(posted)
+        except Exception:
+            pass
+        return job
+
+    if pending:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+            jobs = list(ex.map(_enrich_tb_detail, pending))
+
     return jobs
+
 
 PROTOCOL_DISPATCHER = {
     'icims_jibe': driver_icims_jibe,
@@ -553,6 +689,7 @@ PROTOCOL_DISPATCHER = {
     'schema_org': driver_schema_org,
     'talentbrew': driver_talentbrew
 }
+
 
 def execute_driver(feed):
     protocol = feed.get('protocol')
