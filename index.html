@@ -2252,7 +2252,7 @@
                 if (qualifyingOnly && job.Employment_Type !== 'Full-Time') return false;
                 if (categoryVal !== 'ALL' && job.Category !== categoryVal) return false;
                 if (plazaVal !== 'ALL' && job.Plaza_Location !== plazaVal) return false;
-                if (employerVal !== 'ALL' && job.Company !== employerVal) return false;
+                if (employerVal !== 'ALL' && job.Company !== employerVal && job.Official_Company !== employerVal) return false;
                 if (!matchesPayFilter(job, payVal)) return false;
                 if (searchVal) {
                     const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Estimated_Salary || ''} ${job.Salary_Source || ''} ${job.Description || ''}`.toLowerCase();
@@ -2286,7 +2286,7 @@
                 if (qualifyingOnly && job.Employment_Type !== 'Full-Time') return false;
                 if (categoryVal !== 'ALL' && job.Category !== categoryVal) return false;
                 if (plazaVal !== 'ALL' && job.Plaza_Location !== plazaVal) return false;
-                if (employerVal !== 'ALL' && job.Company !== employerVal) return false;
+                if (employerVal !== 'ALL' && job.Company !== employerVal && job.Official_Company !== employerVal) return false;
                 if (!matchesPayFilter(job, payVal)) return false;
                 if (searchVal) {
                     const matchText = `${job.Job_Title} ${job.Company} ${job.Plaza_Location} ${job.Location} ${job.Category} ${job.Phone || ''} ${job.Estimated_Salary || ''} ${job.Salary_Source || ''} ${job.Description || ''}`.toLowerCase();
@@ -2363,7 +2363,7 @@
                 if (qualifyingOnly && job.Employment_Type !== 'Full-Time') return false;
                 if (categoryVal !== 'ALL' && job.Category !== categoryVal) return false;
                 if (plazaVal !== 'ALL' && job.Plaza_Location !== plazaVal) return false;
-                if (employerVal !== 'ALL' && job.Company !== employerVal) return false;
+                if (employerVal !== 'ALL' && job.Company !== employerVal && job.Official_Company !== employerVal) return false;
                 if (!matchesPayFilter(job, payVal)) return false;
 
                 if (searchVal) {

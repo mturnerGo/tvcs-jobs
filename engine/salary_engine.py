@@ -167,8 +167,8 @@ OCCUPATION_RULES = [
      '172051', 'Civil & Structural Engineers', 'civil-engineer', False),
     (r'\b(electrical\s+bim|electrical\s+engineer)\b',
      '172071', 'Electrical Engineers & BIM Designers', 'electrical-engineer', False),
-    (r'\b(structural\s+design\s+technician|vdc\s+4d)\b',
-     '173011', 'Engineering & CAD/VDC Designers', None, False),
+    (r'\b(bim\s+specialist|structural\s+design\s+technician|vdc\s+|autodesk\s+forma)\b',
+     '173011', 'Engineering, BIM & VDC Specialists', None, False),
 
     # --- Hospitality & Restaurants ---
     (r'\b(restaurant\s+manager|kitchen\s+manager|assistant\s+manager|assistant\s+restaurant\s+manager)\b',
@@ -213,8 +213,12 @@ OCCUPATION_RULES = [
      '472152', 'Plumbers & Pipefitters', None, True),
     (r'\b(mechanic|lift\s+station|engine\s+service)\b',
      '499071', 'Maintenance & Fleet Mechanics', None, True),
-    (r'\b(evs\s+|custodian|custodial)\b',
-     '372011', 'Environmental Services & Custodial', None, True),
+    (r'\b(evs\s+|custodian|custodial|sanitation\s+worker)\b',
+     '372011', 'Environmental Services, Sanitation & Custodial', None, True),
+    (r'\b(wastewater|water.*operator|lift\s+station|utilities\s+tech)\b',
+     '499071', 'Water, Wastewater & Utility Operators', None, True),
+    (r'\b(groomer)\b',
+     '399032', 'Pet Groomers & Care Specialists', None, True),
 
     # --- Sales, Marketing, HR, Operations & Admin ---
     (r'\b(field\s+sales|business\s+developer|account\s+manager|telesales)\b',

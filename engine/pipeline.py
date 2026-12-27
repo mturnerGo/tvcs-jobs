@@ -1,11 +1,13 @@
 """
 TVCS Scalable Master Pipeline
 -----------------------------
-Executes all declarative feeds from company_feeds.json, protects against
-transient feed outages, strips out-of-area non-local postings, enriches every
-job with WhitelistMatcher + SalaryIntelligenceEngine (Employer Posted ->
-BLS OEWS 2025 Wildwood–The Villages MSA -> Levels.fyi Central FL), deduplicates,
-and syncs to jobs_data.json and tvcs_jobs.db.
+Executes all strictly verified TVCS Category I-IV employer ATS feeds from
+company_feeds.json (ZERO stale unverified carryover — every listing is live
+from official ATS endpoints), enforces strict WhitelistMatcher verification
+against the 785 certified TVCS businesses, enriches every job with
+SalaryIntelligenceEngine (Employer Posted -> Levels.fyi Company Ladders ->
+BLS OEWS 2025 Wildwood–The Villages MSA), deduplicates, and syncs to
+jobs_data.json, employers_data.json, and tvcs_jobs.db.
 """
 
 import json
@@ -25,18 +27,19 @@ from engine.salary_engine import SalaryIntelligenceEngine
 NON_LOCAL_BLOCKLIST = [
     'bengaluru', 'bangalore', 'karnataka', 'noida', 'uttar pradesh',
     'davao city', 'philippines', 'india', 'eden prairie, minnesota',
-    'morgantown, west virginia', 'woodstock, ga', 'atlanta commercial ga'
+    'morgantown, west virginia', 'woodstock, ga', 'atlanta commercial ga',
+    'wildwood, mo', 'missouri', 'irving, tx', '/job/irving/'
 ]
 
 
 def is_junk_non_local(job: dict) -> bool:
-    blob = f"{job.get('Job_Title', '')} {job.get('Location', '')}".lower()
+    blob = f"{job.get('Job_Title', '')} {job.get('Location', '')} {job.get('Job_Link', '')}".lower()
     return any(term in blob for term in NON_LOCAL_BLOCKLIST)
 
 
 def run_pipeline(dry_run=False):
     print("=" * 70)
-    print("  TVCS UNIFIED JOB INGESTION PIPELINE")
+    print("  TVCS UNIFIED LIVE JOB INGESTION PIPELINE (ZERO STALE CACHE)")
     print(f"  Mode: {'DRY RUN (Validation Only)' if dry_run else 'PRODUCTION SYNC'}")
     print("=" * 70)
 
@@ -45,28 +48,17 @@ def run_pipeline(dry_run=False):
         config = json.load(f)
 
     feeds = config.get('feeds', [])
-    print(f"[*] Loaded {len(feeds)} declarative company feeds from company_feeds.json")
+    print(f"[*] Loaded {len(feeds)} verified TVCS employer ATS feeds from company_feeds.json")
 
-    # 2. Initialize Whitelist Matcher & Salary Intelligence Engine
+    # 2. Initialize Strict Whitelist Matcher & Salary Intelligence Engine
     matcher = WhitelistMatcher('employers_data.json')
     salary_engine = SalaryIntelligenceEngine()
-    print(f"[*] Whitelist Matcher initialized with {len(matcher.exact_map)} certified employers")
+    print(f"[*] Strict Whitelist Matcher initialized with {len(matcher.exact_map)} official TVCS employers")
 
-    # Load previous jobs_data.json for outage protection + autonomous feed preservation
-    previous_jobs = []
-    try:
-        with open('jobs_data.json', 'r', encoding='utf-8') as f:
-            previous_jobs = json.load(f)
-    except Exception as e:
-        print(f"Note: existing jobs read error: {e}")
-
-    # 3. Execute declarative feeds concurrently
+    # 3. Execute live declarative feeds concurrently (zero stale carryover!)
     raw_jobs = []
-    feed_counts = {}
-    succeeded_companies = set()
-
-    print("\n[*] Ingesting declarative ATS feeds...")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+    print("\n[*] Ingesting LIVE ATS feeds...")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
         future_to_feed = {executor.submit(execute_driver, f): f for f in feeds}
         for future in concurrent.futures.as_completed(future_to_feed):
             feed = future_to_feed[future]
@@ -75,41 +67,21 @@ def run_pipeline(dry_run=False):
             try:
                 jobs = future.result()
                 raw_jobs.extend(jobs)
-                feed_counts[company] = len(jobs)
-                if len(jobs) > 0:
-                    succeeded_companies.add(company)
-                    # Also track canonical company name for outage protection
-                    succeeded_companies.add(matcher.match(company)['canonical_company'])
-                print(f"  [+] {company}: {len(jobs)} jobs")
+                print(f"  [+] {company}: {len(jobs)} live jobs")
             except Exception as e:
                 print(f"  [!] Failed {company} ({feed_id}): {e}")
 
-    # 4. Outage Protection & Non-Feed Preservation
-    # Keep previously verified jobs if a feed returned 0 (transient network outage)
-    # or if the company comes from an autonomous discovery crawl — excluding junk non-local jobs.
-    preserved_count = 0
-    for j in previous_jobs:
-        if is_junk_non_local(j):
-            continue
-        prev_comp = j.get('Company', '')
-        if prev_comp not in succeeded_companies:
-            # Clear stale hardcoded placeholder salaries so SalaryIntelligenceEngine re-enriches cleanly
-            j_copy = j.copy()
-            if j_copy.get('Salary_Badge_Type') != 'posted':
-                j_copy['Estimated_Salary'] = ''
-                j_copy.pop('Salary_Badge_Type', None)
-            raw_jobs.append(j_copy)
-            preserved_count += 1
+    print(f"\n[*] Total live raw jobs collected: {len(raw_jobs)}")
 
-    print(f"\n[*] Total raw jobs collected: {len(raw_jobs)} (preserved {preserved_count} from non-feed/outage cache)")
-
-    # 5. Warm BLS OEWS 2025 + Levels.fyi benchmark cache for all collected jobs
+    # 4. Warm BLS OEWS 2025 + Levels.fyi benchmark cache for all collected jobs
     salary_engine.warm_cache_for_jobs(raw_jobs)
 
-    # 6. Enrich with Whitelist Matcher + Salary Intelligence Engine & Deduplicate
+    # 5. Strictly verify against official 785 TVCS directory + enrich salaries + deduplicate
     enriched_jobs = []
     seen_links = set()
     seen_keys = set()
+    rejected_unverified = 0
+    official_counts = {}
 
     for job in raw_jobs:
         if is_junk_non_local(job):
@@ -120,20 +92,24 @@ def run_pipeline(dry_run=False):
         if not title or not link:
             continue
 
+        # Strict official TVCS employer check
+        match_info = matcher.match(comp)
+        if not match_info['matched']:
+            rejected_unverified += 1
+            continue
+
         loc = (job.get('Location') or '').strip().lower()
-        key = f"{title.lower()}___{comp.lower()}___{loc}"
+        key = f"{title.lower()}___{match_info['canonical_company'].lower()}___{loc}"
         if link in seen_links or key in seen_keys:
             continue
 
         seen_links.add(link)
         seen_keys.add(key)
 
-        # Match with whitelist
-        match_info = matcher.match(comp)
-
         record = {
             "Job_Title": title,
             "Company": match_info['canonical_company'],
+            "Official_Company": match_info['official_company'],
             "Estimated_Salary": job.get('Estimated_Salary', ''),
             "Location": job.get('Location', 'The Villages, FL'),
             "Plaza_Location": match_info['Plaza_Location'],
@@ -142,12 +118,11 @@ def run_pipeline(dry_run=False):
             "Priority_Tier": match_info['Priority_Tier'],
             "Priority_Label": match_info['Priority_Label'],
             "Job_Link": link,
-            "Description": job.get('Description', f"Active position with {comp}."),
+            "Description": job.get('Description', f"Active verified position with {match_info['canonical_company']}."),
             "Employment_Type": job.get('Employment_Type', 'Full-Time'),
             "TVCS_Qualifying": True
         }
 
-        # Preserve Tier 1 employer-posted salary metadata if already parsed by driver
         for sal_key in (
             'Salary_Min', 'Salary_Max', 'Salary_Median',
             'Salary_Hourly_Min', 'Salary_Hourly_Max',
@@ -156,9 +131,11 @@ def run_pipeline(dry_run=False):
             if sal_key in job and job[sal_key] is not None:
                 record[sal_key] = job[sal_key]
 
-        # Run Multi-Tier Salary Enrichment
         record = salary_engine.enrich_job(record)
         enriched_jobs.append(record)
+
+        off_co = match_info['official_company']
+        official_counts[off_co] = official_counts.get(off_co, 0) + 1
 
     # Sort: Tier 1 first, then Tier 2, 3, 4, then Company name, then Title
     enriched_jobs.sort(key=lambda x: (x['Priority_Tier'], x['Company'], x['Job_Title']))
@@ -166,19 +143,23 @@ def run_pipeline(dry_run=False):
     # Print summary breakdown
     category_counts = {}
     salary_source_counts = {}
+    company_counts = {}
     for j in enriched_jobs:
         c = j['Category']
         category_counts[c] = category_counts.get(c, 0) + 1
         src = j.get('Salary_Source', 'Unknown')
         salary_source_counts[src] = salary_source_counts.get(src, 0) + 1
+        company_counts[j['Company']] = company_counts.get(j['Company'], 0) + 1
 
     print("\n" + "=" * 70)
-    print("  HARVEST & ENRICHMENT REPORT")
+    print("  LIVE VERIFIED HARVEST & ENRICHMENT REPORT")
     print("=" * 70)
-    print(f"Total Unique Validated Jobs: {len(enriched_jobs)}")
+    print(f"Total Unique LIVE Verified Jobs: {len(enriched_jobs)} (rejected {rejected_unverified} unverified)")
     for cat in ['CATEGORY I', 'CATEGORY II', 'CATEGORY III', 'CATEGORY IV']:
         print(f"  * {cat}: {category_counts.get(cat, 0)} jobs")
-    print(f"Total Companies with Active Jobs: {len(set(j['Company'] for j in enriched_jobs))}")
+    print(f"Total Certified Companies with Active Live Jobs: {len(company_counts)}")
+    for co, cnt in sorted(company_counts.items(), key=lambda x: -x[1]):
+        print(f"    - {co}: {cnt}")
     print("\nSalary Data Source Breakdown:")
     for src, cnt in sorted(salary_source_counts.items(), key=lambda x: -x[1]):
         print(f"  * {src}: {cnt} jobs")
@@ -187,30 +168,27 @@ def run_pipeline(dry_run=False):
         print("\n[DRY RUN] No files were modified. Run without --dry-run to apply to production.")
         return enriched_jobs
 
-    # 7. Apply to production files
+    # 6. Write production files
     with open('jobs_data.json', 'w', encoding='utf-8') as f:
         json.dump(enriched_jobs, f, indent=2)
     print("\n[✓] Successfully updated 'jobs_data.json'")
 
-    # Update Active_Jobs_Count in employers_data.json
+    # Update Active_Jobs_Count in employers_data.json accurately by official company key
     try:
         with open('employers_data.json', 'r', encoding='utf-8') as f:
             employers = json.load(f)
-        comp_counts = {}
-        for j in enriched_jobs:
-            comp_counts[j['Company']] = comp_counts.get(j['Company'], 0) + 1
         for emp in employers:
-            emp['Active_Jobs_Count'] = comp_counts.get(emp['Company'], 0)
+            emp['Active_Jobs_Count'] = official_counts.get(emp['Company'], 0)
         with open('employers_data.json', 'w', encoding='utf-8') as f:
             json.dump(employers, f, indent=2)
-        print("[✓] Synchronized Active_Jobs_Count in 'employers_data.json'")
+        print("[✓] Synchronized exact live Active_Jobs_Count in 'employers_data.json'")
     except Exception as e:
         print(f"Note: employers_data.json sync skipped: {e}")
 
-    # Sync to SQLite
+    # Sync to SQLite (replace entire live set so expired rows are purged!)
     conn = sqlite3.connect('tvcs_jobs.db')
     cursor = conn.cursor()
-    cursor.execute("DELETE FROM job_postings WHERE source = 'Unified Pipeline'")
+    cursor.execute("DELETE FROM job_postings")
     for j in enriched_jobs:
         cursor.execute('''
             INSERT OR REPLACE INTO job_postings 
@@ -230,7 +208,7 @@ def run_pipeline(dry_run=False):
         ))
     conn.commit()
     conn.close()
-    print("[✓] Successfully synchronized 'tvcs_jobs.db'")
+    print("[✓] Successfully synchronized 'tvcs_jobs.db' (purged all stale records)")
     print("=" * 70)
 
     return enriched_jobs

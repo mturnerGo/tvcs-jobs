@@ -17,6 +17,7 @@ Standardized API fetchers for common applicant tracking systems:
 """
 
 import concurrent.futures
+import time
 import urllib.request
 import urllib.parse
 import ssl
@@ -150,7 +151,7 @@ def driver_workday_cxs(feed):
                     filter_kws = feed.get('filter_keywords')
                     if filter_kws and not any(k in loc_lower for k in filter_kws):
                         continue
-                    clean_base = base_url.replace('/wday/cxs', '')
+                    clean_base = re.sub(r'/wday/cxs/[^/]+/', '/en-US/', base_url)
                     job_url = f"{clean_base}{ext}"
 
                     pending.append((ext, {
@@ -166,9 +167,11 @@ def driver_workday_cxs(feed):
                 offset += limit
                 if offset >= total or len(postings) < limit:
                     break
+                time.sleep(0.4)
             except Exception as e:
                 print(f"[Workday] Error for {company} (query: {q}): {e}")
                 break
+        time.sleep(0.6)
 
     # Concurrently fetch Workday job detail JSONs to pull employer-posted salary ranges
     def _enrich_workday_detail(item):
@@ -189,7 +192,7 @@ def driver_workday_cxs(feed):
         return job
 
     if pending:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
             jobs = list(ex.map(_enrich_workday_detail, pending))
 
     return jobs
@@ -767,6 +770,72 @@ def driver_levels_fyi_jobs(feed):
     return jobs
 
 
+# 14. DirectEmployers / Jobsyn Solr API Driver (e.g. Jacobs/CH2M., Inc.)
+def driver_jobsyn(feed):
+    jobs = []
+    company = feed['company']
+    domain = feed['domain']
+    buid = feed['buid']
+    location = feed.get('location', 'The Villages, FL')
+    radius = feed.get('radius', 15)
+    seen_guids = set()
+
+    for page in range(1, 5):
+        qs = urllib.parse.urlencode({
+            'page': page,
+            'num_items': 25,
+            'location': location,
+            'radius': radius,
+            'buids': buid
+        })
+        api_url = f"https://prod-search-api.jobsyn.org/api/v1/solr/search?{qs}"
+        hdrs = {
+            'User-Agent': DEFAULT_HEADERS['User-Agent'],
+            'Accept': 'application/json',
+            'x-origin': domain,
+            'Origin': f'https://{domain}',
+            'Referer': f'https://{domain}/'
+        }
+        try:
+            data = fetch_json(api_url, headers=hdrs, timeout=12)
+            items = data.get('jobs', [])
+            if not items:
+                break
+            for it in items:
+                guid = it.get('guid')
+                title = (it.get('title_exact') or '').strip()
+                slug = it.get('title_slug') or ''
+                city = (it.get('city_exact') or 'The Villages').strip()
+                state = (it.get('state_short') or 'FL').strip()
+                if not guid or not title or not slug or guid in seen_guids:
+                    continue
+                if state.upper() != 'FL':
+                    continue
+                seen_guids.add(guid)
+                loc_slug = f"{re.sub(r'[^a-z0-9]+', '-', city.lower()).strip('-')}-{state.lower()}"
+                job_url = f"https://{domain}/{loc_slug}/{slug}/{guid}/job/"
+                desc = it.get('description') or ''
+                posted = parse_posted_salary_from_text(desc)
+
+                job = {
+                    "Job_Title": title,
+                    "Company": company,
+                    "Estimated_Salary": "",
+                    "Location": f"{city}, {state}",
+                    "Job_Link": job_url,
+                    "Description": f"Verified active opening with {company} in {city}, {state}.",
+                    "Employment_Type": "Part-Time" if "part-time" in title.lower() or "part time" in title.lower() else "Full-Time"
+                }
+                jobs.append(_apply_posted_salary(job, posted))
+            total = data.get('pagination', {}).get('total', 0)
+            if len(seen_guids) >= total or len(items) < 10:
+                break
+        except Exception as e:
+            print(f"[Jobsyn] Error for {company} (page {page}): {e}")
+            break
+    return jobs
+
+
 PROTOCOL_DISPATCHER = {
     'icims_jibe': driver_icims_jibe,
     'workday_cxs': driver_workday_cxs,
@@ -780,7 +849,8 @@ PROTOCOL_DISPATCHER = {
     'paylocity': driver_paylocity,
     'schema_org': driver_schema_org,
     'talentbrew': driver_talentbrew,
-    'levels_fyi_jobs': driver_levels_fyi_jobs
+    'levels_fyi_jobs': driver_levels_fyi_jobs,
+    'jobsyn': driver_jobsyn
 }
 
 

@@ -1,35 +1,16 @@
 {
-  "description": "Declarative registry of approved TVCS company job feeds and ATS endpoints",
-  "version": "1.0",
+  "description": "Declarative registry of strictly verified TVCS Category I-IV employer ATS feeds",
+  "version": "2.0",
   "feeds": [
     {
-      "id": "uf_health_villages",
-      "company": "UF Health (The Villages Hospital)",
-      "protocol": "icims_jibe",
-      "url": "https://jobs.ufhealth.org/api/jobs",
-      "params": {
-        "stretchUnit": "MILES",
-        "stretch": 10,
-        "location": "The Villages",
-        "limit": 100
-      }
-    },
-    {
-      "id": "the_villages_health",
-      "company": "The Villages Health / CenterWell",
-      "protocol": "workday_cxs",
-      "base_url": "https://humana.wd5.myworkdayjobs.com/wday/cxs/humana/CenterWell_External_Career_Site",
-      "search_queries": ["Villages", "Lady Lake"]
-    },
-    {
       "id": "tvcs_schools",
-      "company": "The Villages Charter School",
+      "company": "The Villages Charter School, Inc.",
       "protocol": "adp_wfn",
       "cid": "9d9691d5-3462-4689-a406-011d044de96e"
     },
     {
       "id": "the_villages_operating",
-      "company": "The Villages Operating Entities",
+      "company": "The Villages of Lake-Sumter, Inc",
       "protocol": "adp_wfn",
       "cid": "ea774d00-96ec-4432-b137-9f604cbb5c8e"
     },
@@ -40,29 +21,47 @@
       "cid": "c804bf4f-d461-4f38-861c-c50199110eeb"
     },
     {
-      "id": "wildwood_city",
-      "company": "City of Wildwood",
-      "protocol": "neogov",
-      "agency": "wildwoodfl"
+      "id": "jacobs_ch2m",
+      "company": "Jacobs/CH2M., Inc.",
+      "protocol": "jobsyn",
+      "domain": "jacobs.jobs",
+      "buid": 36701,
+      "location": "The Villages, FL",
+      "radius": 15
     },
     {
-      "id": "lake_sumter_state_college",
-      "company": "Lake-Sumter State College",
-      "protocol": "neogov",
-      "agency": "lsscedu"
+      "id": "down_to_earth",
+      "company": "Down To Earth Landscaping",
+      "protocol": "dayforce_playwright",
+      "portal_url": "https://jobs.dayforcehcm.com/en-US/down2earth/CANDIDATEPORTAL"
     },
     {
-      "id": "sumter_county_bocc",
-      "company": "Sumter County BOCC",
-      "protocol": "neogov",
-      "agency": "sumtercountyfl"
+      "id": "the_villages_health",
+      "company": "CenterWell The Villages",
+      "protocol": "workday_cxs",
+      "base_url": "https://humana.wd5.myworkdayjobs.com/wday/cxs/humana/CenterWell_External_Career_Site",
+      "search_queries": ["Villages", "Lady Lake"]
     },
     {
-      "id": "fmk_hospitality",
-      "company": "FMK Restaurant Group",
-      "protocol": "clearcompany_api",
-      "api_uuid": "9ae853b3-e7d0-cc4c-4567-528244529a41",
-      "apply_base": "https://fmkhospitalitygroup.clearcompany.com/careers/jobs"
+      "id": "humana_levels_local",
+      "company": "CenterWell The Villages",
+      "protocol": "levels_fyi_jobs",
+      "company_slug": "humana",
+      "location_slug": "orlando-daytona-bch-melbrn-area",
+      "filter_locations": ["the villages", "lady lake, fl", "wildwood, fl", "sumter county"]
+    },
+    {
+      "id": "florida_cancer_specialists",
+      "company": "Florida Cancer Specialists",
+      "protocol": "workday_cxs",
+      "base_url": "https://flcancer.wd1.myworkdayjobs.com/wday/cxs/flcancer/FLCancer_Careers",
+      "search_queries": ["Villages", "Lady Lake"]
+    },
+    {
+      "id": "concierge_homecare",
+      "company": "Concierge Homecare",
+      "protocol": "adp_wfn",
+      "cid": "ce2f2d73-4f05-4dc0-bee5-c701d2b36516"
     },
     {
       "id": "seacoast_bank",
@@ -73,24 +72,12 @@
       "query": "The Villages"
     },
     {
-      "id": "down_to_earth",
-      "company": "Down To Earth Landscaping",
-      "protocol": "dayforce_playwright",
-      "portal_url": "https://jobs.dayforcehcm.com/en-US/down2earth/CANDIDATEPORTAL"
-    },
-    {
-      "id": "four_rivers",
-      "company": "4 Rivers Smokehouse",
-      "protocol": "workstream",
-      "slug": "4-rivers-smokehouse",
-      "token": "277e58a2"
-    },
-    {
-      "id": "florida_cancer_specialists",
-      "company": "Florida Cancer Specialists",
-      "protocol": "workday_cxs",
-      "base_url": "https://flcancer.wd1.myworkdayjobs.com/wday/cxs/flcancer/FLCancer_Careers",
-      "search_queries": ["Villages", "Wildwood", "Lady Lake"]
+      "id": "seacoast_levels_local",
+      "company": "Seacoast National Bank",
+      "protocol": "levels_fyi_jobs",
+      "company_slug": "seacoast-bank",
+      "location_slug": "florida-usa",
+      "filter_locations": ["the villages, fl", "colony branch", "lake sumter", "wildwood, fl", "lady lake, fl"]
     },
     {
       "id": "toojays_deli",
@@ -100,24 +87,11 @@
       "filter_locations": ["villages", "lady lake", "wildwood"]
     },
     {
-      "id": "oak_and_stone",
-      "company": "Oak & Stone",
-      "protocol": "paylocity",
-      "url": "https://recruiting.paylocity.com/recruiting/jobs/All/7c5ae1d6-ff26-48a4-a2e9-ca34e2220f34/Oak-Stone-Eastport",
-      "filter_locations": ["villages", "wildwood", "middleton", "eastport"]
-    },
-    {
       "id": "massey_services",
       "company": "Massey Services/GreenUP Landscape Svcs",
       "protocol": "workday_cxs",
       "base_url": "https://masseyservices.wd5.myworkdayjobs.com/wday/cxs/masseyservices/masseyservices",
-      "search_queries": ["Villages", "Wildwood", "Lady Lake"]
-    },
-    {
-      "id": "concierge_homecare",
-      "company": "Concierge Homecare",
-      "protocol": "adp_wfn",
-      "cid": "ce2f2d73-4f05-4dc0-bee5-c701d2b36516"
+      "search_queries": ["Villages", "Lady Lake"]
     },
     {
       "id": "att_wireless",
@@ -127,14 +101,6 @@
       "org_id": "117",
       "search_locations": ["Lady Lake, FL"],
       "filter_keywords": ["lady lake", "leesburg", "villages", "wildwood", "sumter"]
-    },
-    {
-      "id": "target_rolling_acres",
-      "company": "Target - Rolling Acres Plaza",
-      "protocol": "workday_cxs",
-      "base_url": "https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers",
-      "search_queries": ["Lady Lake, FL", "The Villages, FL"],
-      "filter_keywords": ["the villages", "lady lake", "32159", "rolling acres"]
     },
     {
       "id": "adventhealth_levels_wildwood",
@@ -153,20 +119,75 @@
       "filter_locations": ["wildwood, fl", "the villages", "lake eye"]
     },
     {
-      "id": "humana_levels_local",
-      "company": "The Villages Health / CenterWell",
-      "protocol": "levels_fyi_jobs",
-      "company_slug": "humana",
-      "location_slug": "orlando-daytona-bch-melbrn-area",
-      "filter_locations": ["the villages", "lady lake, fl", "wildwood, fl", "sumter county"]
+      "id": "bank_of_america_villages",
+      "company": "Bank of America Pinellas Plaza",
+      "protocol": "workday_cxs",
+      "base_url": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-us",
+      "search_queries": ["The Villages"],
+      "filter_keywords": ["the villages", "lady lake", "wildwood"]
     },
     {
-      "id": "seacoast_levels_local",
-      "company": "Seacoast National Bank",
-      "protocol": "levels_fyi_jobs",
-      "company_slug": "seacoast-bank",
-      "location_slug": "florida-usa",
-      "filter_locations": ["the villages, fl", "colony branch", "lake sumter", "wildwood, fl", "lady lake, fl"]
+      "id": "fmk_hospitality",
+      "company": "Bluefin Grill and Bar",
+      "protocol": "clearcompany_api",
+      "api_uuid": "9ae853b3-e7d0-cc4c-4567-528244529a41",
+      "apply_base": "https://fmkhospitalitygroup.clearcompany.com/careers/jobs"
+    },
+    {
+      "id": "oak_and_stone",
+      "company": "Oak & Stone",
+      "protocol": "paylocity",
+      "url": "https://recruiting.paylocity.com/recruiting/jobs/All/7c5ae1d6-ff26-48a4-a2e9-ca34e2220f34/Oak-Stone-Eastport",
+      "filter_locations": ["villages", "wildwood", "middleton", "eastport"]
+    },
+    {
+      "id": "four_rivers",
+      "company": "4 Rivers Smokehouse",
+      "protocol": "workstream",
+      "slug": "4-rivers-smokehouse",
+      "token": "277e58a2"
+    },
+    {
+      "id": "uf_health_villages",
+      "company": "UF Health (The Villages Hospital)",
+      "protocol": "icims_jibe",
+      "url": "https://jobs.ufhealth.org/api/jobs",
+      "params": {
+        "stretchUnit": "MILES",
+        "stretch": 10,
+        "location": "The Villages",
+        "limit": 100
+      }
+    },
+    {
+      "id": "sumter_county_bocc",
+      "company": "Sumter County Board of Commissioners",
+      "protocol": "neogov",
+      "agency": "sumtercountyfl"
+    },
+    {
+      "id": "target_rolling_acres",
+      "company": "Target - Rolling Acres Plaza",
+      "protocol": "workday_cxs",
+      "base_url": "https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers",
+      "search_queries": ["The Villages, FL"],
+      "filter_keywords": ["the villages", "lady lake", "32159", "rolling acres"]
+    },
+    {
+      "id": "cvs_villages",
+      "company": "CVS - Avenida Central",
+      "protocol": "workday_cxs",
+      "base_url": "https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers",
+      "search_queries": ["The Villages"],
+      "filter_keywords": ["the villages", "lady lake", "wildwood"]
+    },
+    {
+      "id": "petco_villages",
+      "company": "Petco",
+      "protocol": "workday_cxs",
+      "base_url": "https://petco.wd504.myworkdayjobs.com/wday/cxs/petco/External",
+      "search_queries": ["Lady Lake"],
+      "filter_keywords": ["the villages", "lady lake", "wildwood"]
     }
   ]
 }
