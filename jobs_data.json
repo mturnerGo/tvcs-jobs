@@ -20,9 +20,9 @@
     "Salary_Hourly_Min": 23.8,
     "Salary_Hourly_Max": 31.35,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "K\u201312 & ESE Charter Teachers (SOC 25-2021) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Full-Time ESE Paraprofessional at The Autism Center",
@@ -45,9 +45,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Full-time Preschool Teacher at Buffalo Ridge",
@@ -70,9 +70,9 @@
     "Salary_Hourly_Min": 14.47,
     "Salary_Hourly_Max": 17.32,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Preschool Teachers (SOC 25-2011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Part-Time Afternoon Preschool Teacher Assistant",
@@ -95,9 +95,9 @@
     "Salary_Hourly_Min": 14.06,
     "Salary_Hourly_Max": 17.88,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Teaching Assistants & Behavior Techs (SOC 25-9045) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Part-Time Afternoon Preschool Teacher Assistant at Middleton",
@@ -120,9 +120,9 @@
     "Salary_Hourly_Min": 14.06,
     "Salary_Hourly_Max": 17.88,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Teaching Assistants & Behavior Techs (SOC 25-9045) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Part-Time Buffalo Adventure Guide at The Autism Center",
@@ -145,9 +145,9 @@
     "Salary_Hourly_Min": 16.5,
     "Salary_Hourly_Max": 23.38,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Recreation & Youth Program Staff (SOC 39-9032) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Part-Time Clinic Assistant Buffalo Adventures at Buffalo Ridge",
@@ -170,9 +170,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "School Psychologist at The Autism Center",
@@ -195,9 +195,9 @@
     "Salary_Hourly_Min": 31.15,
     "Salary_Hourly_Max": 44.42,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "School Psychologists (SOC 19-3034) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Speech/Language Substitute Teacher",
@@ -220,9 +220,9 @@
     "Salary_Hourly_Min": 14.06,
     "Salary_Hourly_Max": 17.88,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Teaching Assistants & Behavior Techs (SOC 25-9045) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Business Processes & Controls Senior Accountant",
@@ -245,9 +245,9 @@
     "Salary_Hourly_Min": 30.0,
     "Salary_Hourly_Max": 47.76,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Accountants & Auditors (SOC 13-2011) \u00b7 Levels.fyi Central FL median: $114,500/yr",
-    "Levels_Fyi_Median": 114500,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 114500
   },
   {
     "Job_Title": "Director of Tax",
@@ -270,9 +270,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Engine Service Associate",
@@ -295,9 +295,9 @@
     "Salary_Hourly_Min": 17.49,
     "Salary_Hourly_Max": 26.7,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Maintenance & Fleet Mechanics (SOC 49-9071) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Event Services Associate",
@@ -320,9 +320,9 @@
     "Salary_Hourly_Min": 27.62,
     "Salary_Hourly_Max": 48.98,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Operations, Safety & Event Specialists (SOC 13-1199) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Event Services Team Lead Associate",
@@ -345,9 +345,9 @@
     "Salary_Hourly_Min": 27.62,
     "Salary_Hourly_Max": 48.98,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Operations, Safety & Event Specialists (SOC 13-1199) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Executive Director of Tax",
@@ -370,9 +370,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Marketing Sales Support Coordinator",
@@ -395,9 +395,9 @@
     "Salary_Hourly_Min": 24.64,
     "Salary_Hourly_Max": 46.47,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Marketing & Relations Specialists (SOC 13-1161) \u00b7 Levels.fyi Central FL median: $85,000/yr",
-    "Levels_Fyi_Median": 85000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 85000
   },
   {
     "Job_Title": "Photo Video Manager",
@@ -420,9 +420,9 @@
     "Salary_Hourly_Min": 17.4,
     "Salary_Hourly_Max": 27.64,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Photo & Video Production Managers (SOC 27-4021) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Senior Accountant",
@@ -445,9 +445,9 @@
     "Salary_Hourly_Min": 30.0,
     "Salary_Hourly_Max": 47.76,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Accountants & Auditors (SOC 13-2011) \u00b7 Levels.fyi Central FL median: $114,500/yr",
-    "Levels_Fyi_Median": 114500,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 114500
   },
   {
     "Job_Title": "Senior Social Media Coordinator",
@@ -470,9 +470,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Administrative Assistant (Enhancements)\nReq# 2421",
@@ -495,9 +495,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Administrative & Operations Support (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Branch Irrigation Manager\nReq# 2305",
@@ -520,9 +520,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "CDL Driver\nReq# 2280",
@@ -545,9 +545,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Enhancement Account Manager\nReq# 2307",
@@ -570,9 +570,9 @@
     "Salary_Hourly_Min": 20.79,
     "Salary_Hourly_Max": 33.21,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Golf & Landscaping Supervisors (SOC 37-1012) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Enhancement Crew Member\nReq# 2357",
@@ -595,9 +595,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Enhancement Crew Member\nReq# 2405",
@@ -620,9 +620,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Equipment Operator\nReq# 2183",
@@ -645,9 +645,9 @@
     "Salary_Hourly_Min": 16.44,
     "Salary_Hourly_Max": 18.48,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Landscaping, Golf & Grounds Crew (SOC 37-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Equipment Operator\nReq# 2359",
@@ -670,9 +670,9 @@
     "Salary_Hourly_Min": 16.44,
     "Salary_Hourly_Max": 18.48,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Landscaping, Golf & Grounds Crew (SOC 37-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Equipment Operator\nReq# 2379",
@@ -695,9 +695,9 @@
     "Salary_Hourly_Min": 16.44,
     "Salary_Hourly_Max": 18.48,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Landscaping, Golf & Grounds Crew (SOC 37-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Equipment Operator\nReq# 2439",
@@ -720,9 +720,9 @@
     "Salary_Hourly_Min": 16.44,
     "Salary_Hourly_Max": 18.48,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Landscaping, Golf & Grounds Crew (SOC 37-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Equipment Operator\nReq# 2440",
@@ -745,9 +745,9 @@
     "Salary_Hourly_Min": 16.44,
     "Salary_Hourly_Max": 18.48,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Landscaping, Golf & Grounds Crew (SOC 37-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf F&P Spray Technician\nReq# 2271",
@@ -770,9 +770,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Restaurant\nReq# 2351",
@@ -795,9 +795,9 @@
     "Salary_Hourly_Min": 13.31,
     "Salary_Hourly_Max": 14.76,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Hospitality & Counter Associates (SOC 35-3023) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Restaurant\nReq# 2425",
@@ -820,9 +820,9 @@
     "Salary_Hourly_Min": 13.31,
     "Salary_Hourly_Max": 14.76,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Hospitality & Counter Associates (SOC 35-3023) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Golf Retail\nReq# 2420",
@@ -845,9 +845,9 @@
     "Salary_Hourly_Min": 13.93,
     "Salary_Hourly_Max": 17.6,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Retail Sales Associates (SOC 41-2031) \u00b7 Levels.fyi Central FL median: $40,780/yr",
-    "Levels_Fyi_Median": 40780,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 40780
   },
   {
     "Job_Title": "Green Goods Buyer\nReq# 2438",
@@ -870,9 +870,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Irrigation Manager\nReq# 2268",
@@ -895,9 +895,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Irrigation Technician\nReq# 2295",
@@ -920,9 +920,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Irrigation Technician\nReq# 2408",
@@ -945,9 +945,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Landscape Crew Member\nReq# 2434",
@@ -970,9 +970,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Lawncare Specialist\nReq# 2432",
@@ -995,9 +995,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "MGSS - Golf Superintendent - Operations (Golf Recurr)\nReq# 2447",
@@ -1020,9 +1020,9 @@
     "Salary_Hourly_Min": 20.79,
     "Salary_Hourly_Max": 33.21,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Golf & Landscaping Supervisors (SOC 37-1012) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Maintenance Account Manager\nReq# 2309",
@@ -1045,9 +1045,9 @@
     "Salary_Hourly_Min": 20.79,
     "Salary_Hourly_Max": 33.21,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Golf & Landscaping Supervisors (SOC 37-1012) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Mechanic\nReq# 2353",
@@ -1070,9 +1070,9 @@
     "Salary_Hourly_Min": 17.49,
     "Salary_Hourly_Max": 26.7,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Maintenance & Fleet Mechanics (SOC 49-9071) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Project Superintendent (Construction)\nReq# 2448",
@@ -1095,9 +1095,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "BIM/VDC Coordinator - Data Centers",
@@ -1120,9 +1120,9 @@
     "Salary_Hourly_Min": 22.45,
     "Salary_Hourly_Max": 36.09,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Engineering, BIM & VDC Specialists (SOC 17-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "CSA Engineer (On-Site) (Data Center)",
@@ -1145,9 +1145,9 @@
     "Salary_Hourly_Min": 38.46,
     "Salary_Hourly_Max": 62.5,
     "Salary_Source": "Levels.fyi \u00b7 Jacobs (L2)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Civil, Structural & Project Engineers \u00b7 Verified Jacobs L2 median $95,000/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 95000,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 95000
   },
   {
     "Job_Title": "CxA/Owner Testing Engineer (On-Site) (Data Center)",
@@ -1170,9 +1170,9 @@
     "Salary_Hourly_Min": 38.46,
     "Salary_Hourly_Max": 62.5,
     "Salary_Source": "Levels.fyi \u00b7 Jacobs (L2)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Civil, Structural & Project Engineers \u00b7 Verified Jacobs L2 median $95,000/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 95000,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 95000
   },
   {
     "Job_Title": "Digital Delivery (VDC/BIM) Project Lead (Data Centers)",
@@ -1195,9 +1195,9 @@
     "Salary_Hourly_Min": 41.44,
     "Salary_Hourly_Max": 68.51,
     "Salary_Source": "BLS 2025 (Florida) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Data & Analytics Specialists (SOC 15-2051) \u00b7 Levels.fyi Central FL median: $91,500/yr",
-    "Levels_Fyi_Median": 91500,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 91500
   },
   {
     "Job_Title": "Digital Delivery Autodesk Forma Coordinator / Trainer (Data Centers)",
@@ -1220,9 +1220,9 @@
     "Salary_Hourly_Min": 41.44,
     "Salary_Hourly_Max": 68.51,
     "Salary_Source": "BLS 2025 (Florida) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Data & Analytics Specialists (SOC 15-2051) \u00b7 Levels.fyi Central FL median: $91,500/yr",
-    "Levels_Fyi_Median": 91500,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 91500
   },
   {
     "Job_Title": "Digital Delivery Systems & Data Lead - Procurement (Data Center)",
@@ -1245,9 +1245,9 @@
     "Salary_Hourly_Min": 41.44,
     "Salary_Hourly_Max": 68.51,
     "Salary_Source": "BLS 2025 (Florida) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Data & Analytics Specialists (SOC 15-2051) \u00b7 Levels.fyi Central FL median: $91,500/yr",
-    "Levels_Fyi_Median": 91500,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 91500
   },
   {
     "Job_Title": "Digital Delivery Systems & Data Lead - Scheduling (Data Center)",
@@ -1270,9 +1270,9 @@
     "Salary_Hourly_Min": 41.44,
     "Salary_Hourly_Max": 68.51,
     "Salary_Source": "BLS 2025 (Florida) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Data & Analytics Specialists (SOC 15-2051) \u00b7 Levels.fyi Central FL median: $91,500/yr",
-    "Levels_Fyi_Median": 91500,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 91500
   },
   {
     "Job_Title": "Electrical BIM Designer (Data Centers)",
@@ -1295,9 +1295,9 @@
     "Salary_Hourly_Min": 36.65,
     "Salary_Hourly_Max": 64.47,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Electrical Engineers & BIM Designers (SOC 17-2071) \u00b7 Levels.fyi Central FL median: $115,000/yr",
-    "Levels_Fyi_Median": 115000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 115000
   },
   {
     "Job_Title": "Electrical Engineer (Data Center)",
@@ -1320,9 +1320,9 @@
     "Salary_Hourly_Min": 38.46,
     "Salary_Hourly_Max": 62.5,
     "Salary_Source": "Levels.fyi \u00b7 Jacobs (L2)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Civil, Structural & Project Engineers \u00b7 Verified Jacobs L2 median $95,000/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 95000,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 95000
   },
   {
     "Job_Title": "FM/OEM Digital Delivery Specialist (Data centers)",
@@ -1345,9 +1345,9 @@
     "Salary_Hourly_Min": 41.44,
     "Salary_Hourly_Max": 68.51,
     "Salary_Source": "BLS 2025 (Florida) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Data & Analytics Specialists (SOC 15-2051) \u00b7 Levels.fyi Central FL median: $91,500/yr",
-    "Levels_Fyi_Median": 91500,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 91500
   },
   {
     "Job_Title": "Field Material Controller",
@@ -1370,9 +1370,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Mechanical Engineer (On-Site) (Data Center)",
@@ -1395,9 +1395,9 @@
     "Salary_Hourly_Min": 38.46,
     "Salary_Hourly_Max": 62.5,
     "Salary_Source": "Levels.fyi \u00b7 Jacobs (L2)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Civil, Structural & Project Engineers \u00b7 Verified Jacobs L2 median $95,000/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 95000,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 95000
   },
   {
     "Job_Title": "Roadway Project Manager - FDOT (PE)",
@@ -1420,9 +1420,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Sanitation Worker II",
@@ -1445,9 +1445,9 @@
     "Salary_Hourly_Min": 14.56,
     "Salary_Hourly_Max": 17.51,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Environmental Services, Sanitation & Custodial (SOC 37-2011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Senior BIM Specialist | Structural | Data Centers",
@@ -1494,9 +1494,9 @@
     "Salary_Hourly_Min": 39.42,
     "Salary_Hourly_Max": 69.71,
     "Salary_Source": "Levels.fyi \u00b7 Jacobs (L3)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Civil, Structural & Project Engineers \u00b7 Verified Jacobs L3 median $100,000/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "Structural Design Technician",
@@ -1519,9 +1519,9 @@
     "Salary_Hourly_Min": 22.45,
     "Salary_Hourly_Max": 36.09,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Engineering, BIM & VDC Specialists (SOC 17-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Structural Engineer SME - AI Data Centers",
@@ -1544,9 +1544,9 @@
     "Salary_Hourly_Min": 54.33,
     "Salary_Hourly_Max": 75.0,
     "Salary_Source": "Levels.fyi \u00b7 Jacobs (L4)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Civil, Structural & Project Engineers \u00b7 Verified Jacobs L4 median $125,000/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 125000,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 125000
   },
   {
     "Job_Title": "VDC Automations & Integrations Coordinator (Data Center)",
@@ -1569,9 +1569,9 @@
     "Salary_Hourly_Min": 22.45,
     "Salary_Hourly_Max": 36.09,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Engineering, BIM & VDC Specialists (SOC 17-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "VDC Coordinator",
@@ -1594,9 +1594,9 @@
     "Salary_Hourly_Min": 22.45,
     "Salary_Hourly_Max": 36.09,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Engineering, BIM & VDC Specialists (SOC 17-3011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "VDC Engineer",
@@ -1619,9 +1619,9 @@
     "Salary_Hourly_Min": 38.46,
     "Salary_Hourly_Max": 62.5,
     "Salary_Source": "Levels.fyi \u00b7 Jacobs (L2)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Civil, Structural & Project Engineers \u00b7 Verified Jacobs L2 median $95,000/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 95000,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 95000
   },
   {
     "Job_Title": "Wastewater Lead Operator - The Villages, FL",
@@ -1644,9 +1644,9 @@
     "Salary_Hourly_Min": 17.49,
     "Salary_Hourly_Max": 26.7,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Water, Wastewater & Utility Operators (SOC 49-9071) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "BILLING & COLLECTION TECH II",
@@ -1909,9 +1909,9 @@
     "Salary_Hourly_Min": 53.32,
     "Salary_Hourly_Max": 65.53,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Nurse Practitioners (APRN/NP) (SOC 29-1171) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
   },
   {
     "Job_Title": "Certified Medical Assistant Primary Care",
@@ -1934,9 +1934,9 @@
     "Salary_Hourly_Min": 18.15,
     "Salary_Hourly_Max": 22.4,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Medical Assistants (SOC 31-9092) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Radiology Technologist/BMO",
@@ -1959,9 +1959,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Wealth Management Client Associate",
@@ -1984,15 +1984,15 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Cardiac Sonographer",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$34.81 \u2013 $45.77/hr ($72K\u2013$95K/yr)",
+    "Estimated_Salary": "$77,900 \u2013 $106,300/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2001,17 +2001,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Cardiac-Sonographer_R-436505-1",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 72400,
-    "Salary_Max": 95200,
-    "Salary_Median": 82940,
-    "Salary_Hourly_Min": 34.81,
-    "Salary_Hourly_Max": 45.77,
-    "Salary_Source": "BLS 2025 \u00b7 Florida",
-    "Salary_Occupation": "Diagnostic Medical Sonographers (SOC 29-2032) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 77900,
+    "Salary_Max": 106300,
+    "Salary_Median": 92100,
+    "Salary_Hourly_Min": 37.45,
+    "Salary_Hourly_Max": 51.11,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Cardiologist",
@@ -2026,7 +2025,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Cardiologist_R-428611",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 140650,
     "Salary_Max": 308200,
@@ -2034,15 +2033,15 @@
     "Salary_Hourly_Min": 67.62,
     "Salary_Hourly_Max": 148.17,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "Care Management Social Worker",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$60,460 \u2013 $74,700/yr",
+    "Estimated_Salary": "$65,000 \u2013 $88,600/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2051,23 +2050,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Care-Management-Social-Worker_R-432671",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 60460,
-    "Salary_Max": 74700,
-    "Salary_Median": 73200,
-    "Salary_Hourly_Min": 29.07,
-    "Salary_Hourly_Max": 35.92,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Healthcare Social Workers (LCSW) (SOC 21-1022) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 65000,
+    "Salary_Max": 88600,
+    "Salary_Median": 76800,
+    "Salary_Hourly_Min": 31.25,
+    "Salary_Hourly_Max": 42.6,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Clinical Supervisor - Center Administration",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$18.01 \u2013 $26.07/hr ($37K\u2013$54K/yr)",
+    "Estimated_Salary": "$58,700 \u2013 $70,400/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2076,23 +2074,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Supervisor--Center-Administration_R-438639",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 37450,
-    "Salary_Max": 54220,
-    "Salary_Median": 44170,
-    "Salary_Hourly_Min": 18.01,
-    "Salary_Hourly_Max": 26.07,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 58700,
+    "Salary_Max": 70400,
+    "Salary_Median": 64550,
+    "Salary_Hourly_Min": 28.22,
+    "Salary_Hourly_Max": 33.85,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Concierge",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$18.01 \u2013 $26.07/hr ($37K\u2013$54K/yr)",
+    "Estimated_Salary": "$37,440 \u2013 $42,500/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2101,17 +2098,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Concierge_R-438233",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Part time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 37450,
-    "Salary_Max": 54220,
-    "Salary_Median": 44170,
-    "Salary_Hourly_Min": 18.01,
-    "Salary_Hourly_Max": 26.07,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 37440,
+    "Salary_Max": 42500,
+    "Salary_Median": 39970,
+    "Salary_Hourly_Min": 18.0,
+    "Salary_Hourly_Max": 20.43,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Endocrinologist",
@@ -2126,7 +2122,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Endocrinologist_R-428613",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 140650,
     "Salary_Max": 308200,
@@ -2134,15 +2130,15 @@
     "Salary_Hourly_Min": 67.62,
     "Salary_Hourly_Max": 148.17,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "Home Health Patient Services Coordinator",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$17.41 \u2013 $24.35/hr ($36K\u2013$51K/yr)",
+    "Estimated_Salary": "$40,000 \u2013 $52,300/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2151,23 +2147,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Home-Health-Patient-Services-Coordinator_R-439272",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 36210,
-    "Salary_Max": 50640,
-    "Salary_Median": 40340,
-    "Salary_Hourly_Min": 17.41,
-    "Salary_Hourly_Max": 24.35,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Customer & Patient Service Reps (SOC 43-4051) \u00b7 Levels.fyi Central FL median: $50,178/yr",
-    "Levels_Fyi_Median": 50178,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 40000,
+    "Salary_Max": 52300,
+    "Salary_Median": 46150,
+    "Salary_Hourly_Min": 19.23,
+    "Salary_Hourly_Max": 25.14,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Home Health Physical Therapist",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$81,780 \u2013 $105,760/yr",
+    "Estimated_Salary": "$59.00 \u2013 $83.00/hr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2176,23 +2171,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Home-Health-Physical-Therapist_R-432754",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 81780,
-    "Salary_Max": 105760,
-    "Salary_Median": 99610,
-    "Salary_Hourly_Min": 39.32,
-    "Salary_Hourly_Max": 50.84,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Physical Therapists (SOC 29-1123) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 122720,
+    "Salary_Max": 172640,
+    "Salary_Median": 147680,
+    "Salary_Hourly_Min": 59.0,
+    "Salary_Hourly_Max": 83.0,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Home Health Registered Nurse",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$36.59 \u2013 $45.91/hr ($76K\u2013$95K/yr)",
+    "Estimated_Salary": "$49.00 \u2013 $69.00/hr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2201,23 +2195,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Home-Health-Registered-Nurse_R-435401",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 76110,
-    "Salary_Max": 95480,
-    "Salary_Median": 77110,
-    "Salary_Hourly_Min": 36.59,
-    "Salary_Hourly_Max": 45.91,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Registered Nurses (RN) (SOC 29-1141) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 101920,
+    "Salary_Max": 143520,
+    "Salary_Median": 122720,
+    "Salary_Hourly_Min": 49.0,
+    "Salary_Hourly_Max": 69.0,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Home Health Registered Nurse-Per Diem",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$36.59 \u2013 $45.91/hr ($76K\u2013$95K/yr)",
+    "Estimated_Salary": "$49.00 \u2013 $69.00/hr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2226,23 +2219,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Home-Health-Registered-Nurse-Per-Diem_R-439273",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Part time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 76110,
-    "Salary_Max": 95480,
-    "Salary_Median": 77110,
-    "Salary_Hourly_Min": 36.59,
-    "Salary_Hourly_Max": 45.91,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Registered Nurses (RN) (SOC 29-1141) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 101920,
+    "Salary_Max": 143520,
+    "Salary_Median": 122720,
+    "Salary_Hourly_Min": 49.0,
+    "Salary_Hourly_Max": 69.0,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Inbound Contacts Representative",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$17.41 \u2013 $24.35/hr ($36K\u2013$51K/yr)",
+    "Estimated_Salary": "$38,000 \u2013 $45,800/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2251,23 +2243,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Inbound-Contacts-Representative_R-428671-1",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 36210,
-    "Salary_Max": 50640,
-    "Salary_Median": 40340,
-    "Salary_Hourly_Min": 17.41,
-    "Salary_Hourly_Max": 24.35,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Customer & Patient Service Reps (SOC 43-4051) \u00b7 Levels.fyi Central FL median: $50,178/yr",
-    "Levels_Fyi_Median": 50178,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 38000,
+    "Salary_Max": 45800,
+    "Salary_Median": 41900,
+    "Salary_Hourly_Min": 18.27,
+    "Salary_Hourly_Max": 22.02,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "LPN",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$28.17 \u2013 $30.70/hr ($59K\u2013$64K/yr)",
+    "Estimated_Salary": "$48,900 \u2013 $66,200/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2276,23 +2267,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/LPN_R-432220",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 58590,
-    "Salary_Max": 63860,
-    "Salary_Median": 60900,
-    "Salary_Hourly_Min": 28.17,
-    "Salary_Hourly_Max": 30.7,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Licensed Practical Nurses (LPN) (SOC 29-2061) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 48900,
+    "Salary_Max": 66200,
+    "Salary_Median": 57550,
+    "Salary_Hourly_Min": 23.51,
+    "Salary_Hourly_Max": 31.83,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Medical Assistant",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$18.15 \u2013 $22.40/hr ($38K\u2013$47K/yr)",
+    "Estimated_Salary": "$44,900 \u2013 $60,200/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2301,17 +2291,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Medical-Assistant_R-428669",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 37750,
-    "Salary_Max": 46590,
-    "Salary_Median": 40910,
-    "Salary_Hourly_Min": 18.15,
-    "Salary_Hourly_Max": 22.4,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Medical Assistants (SOC 31-9092) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 44900,
+    "Salary_Max": 60200,
+    "Salary_Median": 52550,
+    "Salary_Hourly_Min": 21.59,
+    "Salary_Hourly_Max": 28.94,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Medical Coding Coordinator - Villages (Pinellas Pl)",
@@ -2365,7 +2354,7 @@
     "Job_Title": "Medical Coding Coordinator - Villages (Santa Barbara Blvd)",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$17.42 \u2013 $25.21/hr ($36K\u2013$52K/yr)",
+    "Estimated_Salary": "$40,000 \u2013 $52,300/yr",
     "Location": "Lady Lake, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2374,17 +2363,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/Lady-Lake-FL/Medical-Coding-Coordinator_R-429206",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 36230,
-    "Salary_Max": 52440,
-    "Salary_Median": 42560,
-    "Salary_Hourly_Min": 17.42,
-    "Salary_Hourly_Max": 25.21,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Medical Coders & Health Info Specialists (SOC 29-2072) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 40000,
+    "Salary_Max": 52300,
+    "Salary_Median": 46150,
+    "Salary_Hourly_Min": 19.23,
+    "Salary_Hourly_Max": 25.14,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Medical Coding Coordinator - Villages (Spanish Springs)",
@@ -2486,7 +2474,7 @@
     "Job_Title": "Nurse Practitioner",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$110,910 \u2013 $136,310/yr",
+    "Estimated_Salary": "$123,800 \u2013 $170,300/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2495,23 +2483,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Nurse-Practitioner_R-428625",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 110910,
-    "Salary_Max": 136310,
-    "Salary_Median": 124930,
-    "Salary_Hourly_Min": 53.32,
-    "Salary_Hourly_Max": 65.53,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Nurse Practitioners (APRN/NP) (SOC 29-1171) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 123800,
+    "Salary_Max": 170300,
+    "Salary_Median": 147050,
+    "Salary_Hourly_Min": 59.52,
+    "Salary_Hourly_Max": 81.88,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Nurse Practitioner, Interventional Pain Management",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$110,910 \u2013 $136,310/yr",
+    "Estimated_Salary": "$123,800 \u2013 $170,300/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2520,23 +2507,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Nurse-Practitioner--Interventional-Pain-Management_R-428622-1",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 110910,
-    "Salary_Max": 136310,
-    "Salary_Median": 124930,
-    "Salary_Hourly_Min": 53.32,
-    "Salary_Hourly_Max": 65.53,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Nurse Practitioners (APRN/NP) (SOC 29-1171) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 123800,
+    "Salary_Max": 170300,
+    "Salary_Median": 147050,
+    "Salary_Hourly_Min": 59.52,
+    "Salary_Hourly_Max": 81.88,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Occupational Therapist Home Health",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$65,400 \u2013 $102,010/yr",
+    "Estimated_Salary": "$54.00 \u2013 $76.00/hr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2545,23 +2531,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Occupational-Therapist-Home-Health_R-425754",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 65400,
-    "Salary_Max": 102010,
-    "Salary_Median": 96310,
-    "Salary_Hourly_Min": 31.44,
-    "Salary_Hourly_Max": 49.04,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Occupational Therapists (SOC 29-1122) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 112320,
+    "Salary_Max": 158080,
+    "Salary_Median": 135200,
+    "Salary_Hourly_Min": 54.0,
+    "Salary_Hourly_Max": 76.0,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Outpatient General Cardiologist (Onsite)",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$140,650 \u2013 $308,200/yr",
+    "Estimated_Salary": "$360,500 \u2013 $495,700/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2570,23 +2555,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Outpatient-General-Cardiologist--Onsite-_R-437078",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 140650,
-    "Salary_Max": 308200,
-    "Salary_Median": 223580,
-    "Salary_Hourly_Min": 67.62,
-    "Salary_Hourly_Max": 148.17,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 360500,
+    "Salary_Max": 495700,
+    "Salary_Median": 428100,
+    "Salary_Hourly_Min": 173.32,
+    "Salary_Hourly_Max": 238.32,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Phlebotomist",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$17.75 \u2013 $20.95/hr ($37K\u2013$44K/yr)",
+    "Estimated_Salary": "$38,000 \u2013 $45,800/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2595,23 +2579,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Phlebotomist_R-433027",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 36920,
-    "Salary_Max": 43570,
-    "Salary_Median": 37390,
-    "Salary_Hourly_Min": 17.75,
-    "Salary_Hourly_Max": 20.95,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Phlebotomists (SOC 31-9097) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 38000,
+    "Salary_Max": 45800,
+    "Salary_Median": 41900,
+    "Salary_Hourly_Min": 18.27,
+    "Salary_Hourly_Max": 22.02,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Physician Assistant, Cardiology",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$112,100 \u2013 $152,040/yr",
+    "Estimated_Salary": "$123,800 \u2013 $170,300/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2620,17 +2603,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Physician-Assistant--Cardiology_R-428621",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 112100,
-    "Salary_Max": 152040,
-    "Salary_Median": 131710,
-    "Salary_Hourly_Min": 53.89,
-    "Salary_Hourly_Max": 73.1,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Physician Assistants (SOC 29-1071) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 123800,
+    "Salary_Max": 170300,
+    "Salary_Median": 147050,
+    "Salary_Hourly_Min": 59.52,
+    "Salary_Hourly_Max": 81.88,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Physician, Interventional Pain Management",
@@ -2645,7 +2627,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Physician--Interventional-Pain-Management_R-428612",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 140650,
     "Salary_Max": 308200,
@@ -2653,15 +2635,15 @@
     "Salary_Hourly_Min": 67.62,
     "Salary_Hourly_Max": 148.17,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "Primary Care Nurse Practitioner/Physician Assistant",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$110,910 \u2013 $136,310/yr",
+    "Estimated_Salary": "$123,800 \u2013 $170,300/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2670,23 +2652,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Primary-Care-Nurse-Practitioner-Physician-Assistant_R-434604",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 110910,
-    "Salary_Max": 136310,
-    "Salary_Median": 124930,
-    "Salary_Hourly_Min": 53.32,
-    "Salary_Hourly_Max": 65.53,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Nurse Practitioners (APRN/NP) (SOC 29-1171) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 123800,
+    "Salary_Max": 170300,
+    "Salary_Median": 147050,
+    "Salary_Hourly_Min": 59.52,
+    "Salary_Hourly_Max": 81.88,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Primary Care Physician",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$140,650 \u2013 $308,200/yr",
+    "Estimated_Salary": "$255,000 \u2013 $298,500/yr",
     "Location": "2 Locations",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2695,17 +2676,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Primary-Care-Physician_R-434164",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 140650,
-    "Salary_Max": 308200,
-    "Salary_Median": 223580,
-    "Salary_Hourly_Min": 67.62,
-    "Salary_Hourly_Max": 148.17,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 255000,
+    "Salary_Max": 298500,
+    "Salary_Median": 276750,
+    "Salary_Hourly_Min": 122.6,
+    "Salary_Hourly_Max": 143.51,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "RN Home Health (contract)",
@@ -2735,7 +2715,7 @@
     "Job_Title": "RN or LPN Clinical Supervisor",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$82,410 \u2013 $143,000/yr",
+    "Estimated_Salary": "$65,000 \u2013 $88,600/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2744,23 +2724,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/RN-or-LPN-Clinical-Supervisor_R-439036",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 82410,
-    "Salary_Max": 143000,
-    "Salary_Median": 104760,
-    "Salary_Hourly_Min": 39.62,
-    "Salary_Hourly_Max": 68.75,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Medical & Health Services Managers (SOC 11-9111) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 65000,
+    "Salary_Max": 88600,
+    "Salary_Median": 76800,
+    "Salary_Hourly_Min": 31.25,
+    "Salary_Hourly_Max": 42.6,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Referral and Scheduling Coordinator",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$18.01 \u2013 $26.07/hr ($37K\u2013$54K/yr)",
+    "Estimated_Salary": "$39,000 \u2013 $49,400/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2769,23 +2748,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Referral-and-Scheduling-Coordinator_R-437264",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 37450,
-    "Salary_Max": 54220,
-    "Salary_Median": 44170,
-    "Salary_Hourly_Min": 18.01,
-    "Salary_Hourly_Max": 26.07,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 39000,
+    "Salary_Max": 49400,
+    "Salary_Median": 44200,
+    "Salary_Hourly_Min": 18.75,
+    "Salary_Hourly_Max": 23.75,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Telesales Agent",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$45,560 \u2013 $83,760/yr",
+    "Estimated_Salary": "$40,600 \u2013 $55,800/yr",
     "Location": "Lady Lake, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2794,23 +2772,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/Lady-Lake-FL/Care-Delivery-Tele-Sales-Agent_R-432557",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 45560,
-    "Salary_Max": 83760,
-    "Salary_Median": 60680,
-    "Salary_Hourly_Min": 21.9,
-    "Salary_Hourly_Max": 40.27,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Sales & Business Development Reps (SOC 41-4012) \u00b7 Levels.fyi Central FL median: $162,000/yr",
-    "Levels_Fyi_Median": 162000,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 40600,
+    "Salary_Max": 55800,
+    "Salary_Median": 48200,
+    "Salary_Hourly_Min": 19.52,
+    "Salary_Hourly_Max": 26.83,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Xray Technologist",
     "Company": "CenterWell The Villages",
     "Official_Company": "CenterWell The Villages",
-    "Estimated_Salary": "$18.01 \u2013 $26.07/hr ($37K\u2013$54K/yr)",
+    "Estimated_Salary": "$53,100 \u2013 $72,500/yr",
     "Location": "The Villages, FL",
     "Plaza_Location": "Village of Spanish Springs",
     "Phone": "(352) 750-1836",
@@ -2819,17 +2796,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://humana.wd5.myworkdayjobs.com/en-US/CenterWell_External_Career_Site/job/The-Villages-FL/Xray-Technologist_R-432192",
     "Description": "Verified position with CenterWell The Villages.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Part time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 37450,
-    "Salary_Max": 54220,
-    "Salary_Median": 44170,
-    "Salary_Hourly_Min": 18.01,
-    "Salary_Hourly_Max": 26.07,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 53100,
+    "Salary_Max": 72500,
+    "Salary_Median": 62800,
+    "Salary_Hourly_Min": 25.53,
+    "Salary_Hourly_Max": 34.86,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Certified Occupational Therapy Assistant (COTA) \u2013 PRN",
@@ -3260,9 +3236,9 @@
     "Salary_Hourly_Min": 53.32,
     "Salary_Hourly_Max": 65.53,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Nurse Practitioners (APRN/NP) (SOC 29-1171) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
   },
   {
     "Job_Title": "APRN/PA Clinic (Villages/Brownwood)",
@@ -3285,9 +3261,9 @@
     "Salary_Hourly_Min": 53.32,
     "Salary_Hourly_Max": 65.53,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Nurse Practitioners (APRN/NP) (SOC 29-1171) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
   },
   {
     "Job_Title": "Clinical Research Coordinator II",
@@ -3302,7 +3278,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/US-FL-Lady-Lake/Clinical-Research-Coordinator-II_JR23402",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 76110,
     "Salary_Max": 95480,
@@ -3310,9 +3286,9 @@
     "Salary_Hourly_Min": 36.59,
     "Salary_Hourly_Max": 45.91,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Registered Nurses (RN) (SOC 29-1141) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
   },
   {
     "Job_Title": "Director of Radiation Oncology",
@@ -3335,9 +3311,9 @@
     "Salary_Hourly_Min": 39.62,
     "Salary_Hourly_Max": 68.75,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Medical & Health Services Managers (SOC 11-9111) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "General Urologist - The Villages, Florida",
@@ -3360,9 +3336,9 @@
     "Salary_Hourly_Min": 67.62,
     "Salary_Hourly_Max": 148.17,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "Lead Radiation Therapist",
@@ -3377,7 +3353,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/US-FL-Lady-Lake/Lead-Radiation-Therapist_JR23075",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 78500,
     "Salary_Max": 106800,
@@ -3385,9 +3361,9 @@
     "Salary_Hourly_Min": 37.74,
     "Salary_Hourly_Max": 51.35,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Radiation Therapists (SOC 29-1124) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Medical Assistant",
@@ -3402,7 +3378,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/US-FL-Lady-Lake/Medical-Assistant_JR23319",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 37750,
     "Salary_Max": 46590,
@@ -3410,9 +3386,9 @@
     "Salary_Hourly_Min": 18.15,
     "Salary_Hourly_Max": 22.4,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Medical Assistants (SOC 31-9092) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Medical Assistant Float",
@@ -3427,7 +3403,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/US-FL-Kissimmee/Medical-Assistant-Float_JR22556-1",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 37750,
     "Salary_Max": 46590,
@@ -3435,9 +3411,9 @@
     "Salary_Hourly_Min": 18.15,
     "Salary_Hourly_Max": 22.4,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Medical Assistants (SOC 31-9092) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Medical Assistant/PSS Float - Radiation",
@@ -3460,9 +3436,9 @@
     "Salary_Hourly_Min": 18.15,
     "Salary_Hourly_Max": 22.4,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Medical Assistants (SOC 31-9092) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Medical Oncologist and Hematologist-The Villages, Florida",
@@ -3485,9 +3461,9 @@
     "Salary_Hourly_Min": 67.62,
     "Salary_Hourly_Max": 148.17,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "PRN Radiation Oncologist",
@@ -3502,7 +3478,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/Brownwood-Office/Locum-Radiation-Oncologist_JR11457",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Part time",
     "TVCS_Qualifying": true,
     "Salary_Min": 140650,
     "Salary_Max": 308200,
@@ -3510,9 +3486,9 @@
     "Salary_Hourly_Min": 67.62,
     "Salary_Hourly_Max": 148.17,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "Patient Financial Navigator",
@@ -3535,9 +3511,9 @@
     "Salary_Hourly_Min": 36.59,
     "Salary_Hourly_Max": 45.91,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Registered Nurses (RN) (SOC 29-1141) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
   },
   {
     "Job_Title": "Patient Service Specialists",
@@ -3560,9 +3536,9 @@
     "Salary_Hourly_Min": 17.41,
     "Salary_Hourly_Max": 24.35,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Customer & Patient Service Reps (SOC 43-4051) \u00b7 Levels.fyi Central FL median: $50,178/yr",
-    "Levels_Fyi_Median": 50178,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 50178
   },
   {
     "Job_Title": "RN Registered Nurse",
@@ -3577,7 +3553,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/US-FL-Lady-Lake/RN-Registered-Nurse_JR23450",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 76110,
     "Salary_Max": 95480,
@@ -3585,9 +3561,9 @@
     "Salary_Hourly_Min": 36.59,
     "Salary_Hourly_Max": 45.91,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Registered Nurses (RN) (SOC 29-1141) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
   },
   {
     "Job_Title": "Radiation Oncologist - The Villages",
@@ -3602,7 +3578,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/US-FL-The-Villages/Radiation-Oncologist---The-Villages_JR23267-1",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 140650,
     "Salary_Max": 308200,
@@ -3610,9 +3586,9 @@
     "Salary_Hourly_Min": 67.62,
     "Salary_Hourly_Max": 148.17,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Physicians (Primary & Specialty) (SOC 29-1215) \u00b7 Levels.fyi Central FL median: $100,000/yr",
-    "Levels_Fyi_Median": 100000,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 100000
   },
   {
     "Job_Title": "Registered Nurse Clinical Research Coordinator III ($2,000 Sign On Bonus)",
@@ -3627,7 +3603,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/US-FL-Lady-Lake/Clinical-Research-Coordinator-III_JR23285",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 76110,
     "Salary_Max": 95480,
@@ -3635,9 +3611,9 @@
     "Salary_Hourly_Min": 36.59,
     "Salary_Hourly_Max": 45.91,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Registered Nurses (RN) (SOC 29-1141) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
   },
   {
     "Job_Title": "Registered Nurse Radiation Oncology",
@@ -3652,7 +3628,7 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://flcancer.wd1.myworkdayjobs.com/en-US/FLCancer_Careers/job/Registered-Nurse-Radiation-Oncology_JR21188-1",
     "Description": "Verified position with Florida Cancer Specialists.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
     "Salary_Min": 76110,
     "Salary_Max": 95480,
@@ -3660,9 +3636,34 @@
     "Salary_Hourly_Min": 36.59,
     "Salary_Hourly_Max": 45.91,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Registered Nurses (RN) (SOC 29-1141) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 68640
+  },
+  {
+    "Job_Title": "Clinic Team Lead - Lake Eye Associates",
+    "Company": "Lake Eye Associates",
+    "Official_Company": "Lake Eye Associates",
+    "Estimated_Salary": "$18.01 \u2013 $26.07/hr ($37K\u2013$54K/yr)",
+    "Location": "Wildwood, FL",
+    "Plaza_Location": "The Villages Regional Medical Center - West Campus",
+    "Phone": "(352) 632-2031",
+    "Category": "CATEGORY III",
+    "Priority_Tier": 3,
+    "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
+    "Job_Link": "https://www.linkedin.com/jobs/view/clinic-team-lead-lake-eye-associates-at-us-eye-4504935823",
+    "Description": "Verified active opening with Lake Eye Associates sourced via Levels.fyi.",
+    "Employment_Type": "Full-Time",
+    "TVCS_Qualifying": true,
+    "Salary_Min": 37450,
+    "Salary_Max": 54220,
+    "Salary_Median": 44170,
+    "Salary_Hourly_Min": 18.01,
+    "Salary_Hourly_Max": 26.07,
+    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
+    "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Ophthalmic Assistant - Lake Eye Associates",
@@ -3685,15 +3686,15 @@
     "Salary_Hourly_Min": 18.15,
     "Salary_Hourly_Max": 22.4,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Medical Assistants (SOC 31-9092) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Customer Service Specialist - GreenUp Villages North",
     "Company": "Massey Services/GreenUP Landscape Svcs",
     "Official_Company": "Massey Services/GreenUP Landscape Svcs",
-    "Estimated_Salary": "$17.41 \u2013 $24.35/hr ($36K\u2013$51K/yr)",
+    "Estimated_Salary": "$16.00 \u2013 $17.00/hr",
     "Location": "Lady Lake, FL",
     "Plaza_Location": "The Villages Industrial Area",
     "Phone": "(352) 748-9188",
@@ -3702,23 +3703,22 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://masseyservices.wd5.myworkdayjobs.com/en-US/masseyservices/job/Lady-Lake-FL/Customer-Service-Specialist---GreenUp-Villages-North_JR105046",
     "Description": "Verified position with Massey Services/GreenUP Landscape Svcs.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 36210,
-    "Salary_Max": 50640,
-    "Salary_Median": 40340,
-    "Salary_Hourly_Min": 17.41,
-    "Salary_Hourly_Max": 24.35,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Customer & Patient Service Reps (SOC 43-4051) \u00b7 Levels.fyi Central FL median: $50,178/yr",
-    "Levels_Fyi_Median": 50178,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 33280,
+    "Salary_Max": 35360,
+    "Salary_Median": 34320,
+    "Salary_Hourly_Min": 16.0,
+    "Salary_Hourly_Max": 17.0,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Inspector Lawn - Green Up Villages Central",
     "Company": "Massey Services/GreenUP Landscape Svcs",
     "Official_Company": "Massey Services/GreenUP Landscape Svcs",
-    "Estimated_Salary": "$17.69 \u2013 $23.94/hr ($37K\u2013$50K/yr)",
+    "Estimated_Salary": "$55,000 \u2013 $65,000/yr",
     "Location": "Leesburg, FL",
     "Plaza_Location": "The Villages Industrial Area",
     "Phone": "(352) 748-9188",
@@ -3727,17 +3727,16 @@
     "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
     "Job_Link": "https://masseyservices.wd5.myworkdayjobs.com/en-US/masseyservices/job/Leesburg-FL/Inspector-Lawn---Green-Up-Villages-Central_JR104197",
     "Description": "Verified position with Massey Services/GreenUP Landscape Svcs.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 36800,
-    "Salary_Max": 49800,
-    "Salary_Median": 42400,
-    "Salary_Hourly_Min": 17.69,
-    "Salary_Hourly_Max": 23.94,
-    "Salary_Source": "BLS 2025 \u00b7 Florida",
-    "Salary_Occupation": "Pest & Lawn Inspectors (SOC 37-2021) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 55000,
+    "Salary_Max": 65000,
+    "Salary_Median": 60000,
+    "Salary_Hourly_Min": 26.44,
+    "Salary_Hourly_Max": 31.25,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Inspector Lawn - GreenUp Villages South",
@@ -3952,9 +3951,9 @@
     "Salary_Hourly_Min": 47.12,
     "Salary_Hourly_Max": 82.13,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Financial & Banking Managers (SOC 11-3031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Assistant Banking Center Manager - Colony Branch (The Villages)",
@@ -3977,9 +3976,9 @@
     "Salary_Hourly_Min": 47.12,
     "Salary_Hourly_Max": 82.13,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Financial & Banking Managers (SOC 11-3031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Call Center Advisor - The Villages",
@@ -4002,34 +4001,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
-  },
-  {
-    "Job_Title": "Client Advisor - Lake Sumter",
-    "Company": "Seacoast National Bank",
-    "Official_Company": "Seacoastl Bank",
-    "Estimated_Salary": "$48,510 \u2013 $94,170/yr",
-    "Location": "The Villages, FL",
-    "Plaza_Location": "The Villages Financial Center",
-    "Phone": "(352) 753-9515",
-    "Category": "CATEGORY III",
-    "Priority_Tier": 3,
-    "Priority_Label": "Category III (Commercial Tenant - 3rd Priority)",
-    "Job_Link": "https://www.linkedin.com/jobs/view/client-advisor-lake-sumter-at-seacoast-bank-4498603091",
-    "Description": "Verified active opening with Seacoast National Bank sourced via Levels.fyi.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true,
-    "Salary_Min": 48510,
-    "Salary_Max": 94170,
-    "Salary_Median": 57810,
-    "Salary_Hourly_Min": 23.32,
-    "Salary_Hourly_Max": 45.27,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Banking & Financial Advisors (SOC 41-3031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Client Advisor - Lake Sumter",
@@ -4052,9 +4026,9 @@
     "Salary_Hourly_Min": 23.32,
     "Salary_Hourly_Max": 45.27,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Banking & Financial Advisors (SOC 41-3031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Fraud Analyst",
@@ -4077,9 +4051,9 @@
     "Salary_Hourly_Min": 38.61,
     "Salary_Hourly_Max": 50.69,
     "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Financial & Risk Analysts (SOC 13-2051) \u00b7 Levels.fyi Central FL median: $134,425/yr",
-    "Levels_Fyi_Median": 134425,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": 134425
   },
   {
     "Job_Title": "Loan Customer Service Specialist (Temporary)",
@@ -4102,9 +4076,9 @@
     "Salary_Hourly_Min": 19.81,
     "Salary_Hourly_Max": 26.06,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Loan & Collections Specialists (SOC 43-4131) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Mortgage Loan Officer - The Villages",
@@ -4127,9 +4101,9 @@
     "Salary_Hourly_Min": 19.39,
     "Salary_Hourly_Max": 43.61,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Loan Officers & Underwriters (SOC 13-2072) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Part-Time Lobby Host - Colony Branch (The Villages)",
@@ -4152,9 +4126,9 @@
     "Salary_Hourly_Min": 13.46,
     "Salary_Hourly_Max": 16.14,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Restaurant Hosts (SOC 35-9031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Part-Time Lobby Host - Colony Branch (The Villages)",
@@ -4177,9 +4151,9 @@
     "Salary_Hourly_Min": 13.46,
     "Salary_Hourly_Max": 16.14,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Restaurant Hosts (SOC 35-9031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Senior Call Center Advisor - The Villages",
@@ -4202,9 +4176,9 @@
     "Salary_Hourly_Min": 18.01,
     "Salary_Hourly_Max": 26.07,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "General Professional / Operations (SOC 43-6014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Senior Loan Booking & Funding Specialist (Temporary)",
@@ -4227,9 +4201,9 @@
     "Salary_Hourly_Min": 19.81,
     "Salary_Hourly_Max": 26.06,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Loan & Collections Specialists (SOC 43-4131) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Teller - Lake Sumter/The Villages",
@@ -4252,9 +4226,9 @@
     "Salary_Hourly_Min": 17.44,
     "Salary_Hourly_Max": 22.08,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Bank Tellers (SOC 43-3071) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Teller - Spanish Springs (The Villages)",
@@ -4277,9 +4251,9 @@
     "Salary_Hourly_Min": 17.44,
     "Salary_Hourly_Max": 22.08,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Bank Tellers (SOC 43-3071) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Assistant Manager",
@@ -4302,9 +4276,9 @@
     "Salary_Hourly_Min": 17.02,
     "Salary_Hourly_Max": 26.32,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Restaurant & Hospitality Managers (SOC 35-1012) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Assistant Restaurant Manager",
@@ -4327,9 +4301,9 @@
     "Salary_Hourly_Min": 17.02,
     "Salary_Hourly_Max": 26.32,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Restaurant & Hospitality Managers (SOC 35-1012) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Bus Person",
@@ -4352,9 +4326,9 @@
     "Salary_Hourly_Min": 13.66,
     "Salary_Hourly_Max": 16.98,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Bussers & Food Runners (SOC 35-9011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Bus Person",
@@ -4377,9 +4351,9 @@
     "Salary_Hourly_Min": 13.66,
     "Salary_Hourly_Max": 16.98,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Bussers & Food Runners (SOC 35-9011) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Cashier - Deli Bakery Coordinator",
@@ -4426,9 +4400,9 @@
     "Salary_Hourly_Min": 16.81,
     "Salary_Hourly_Max": 18.03,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Restaurant & Line Cooks (SOC 35-2014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Delivery Driver - Restaurant Catering",
@@ -4451,9 +4425,9 @@
     "Salary_Hourly_Min": 15.0,
     "Salary_Hourly_Max": 22.5,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Delivery Drivers (SOC 53-3031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Delivery Driver - Restaurant Catering",
@@ -4476,9 +4450,9 @@
     "Salary_Hourly_Min": 15.0,
     "Salary_Hourly_Max": 22.5,
     "Salary_Source": "BLS 2025 \u00b7 Florida",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Delivery Drivers (SOC 53-3031) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Dishwasher",
@@ -4501,9 +4475,9 @@
     "Salary_Hourly_Min": 13.71,
     "Salary_Hourly_Max": 16.34,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Dishwashers (SOC 35-9021) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Dishwasher",
@@ -4526,9 +4500,9 @@
     "Salary_Hourly_Min": 13.71,
     "Salary_Hourly_Max": 16.34,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Dishwashers (SOC 35-9021) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Host",
@@ -4599,9 +4573,9 @@
     "Salary_Hourly_Min": 16.81,
     "Salary_Hourly_Max": 18.03,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Restaurant & Line Cooks (SOC 35-2014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Line Cook",
@@ -4624,9 +4598,9 @@
     "Salary_Hourly_Min": 16.81,
     "Salary_Hourly_Max": 18.03,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Restaurant & Line Cooks (SOC 35-2014) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "Server",
@@ -4680,7 +4654,7 @@
     "Job_Title": "Nurse Practitioner (NP)",
     "Company": "CVS - Avenida Central",
     "Official_Company": "CVS - Avenida Central",
-    "Estimated_Salary": "$110,910 \u2013 $136,310/yr",
+    "Estimated_Salary": "$41.85 \u2013 $90.13/hr",
     "Location": "FL - The Villages",
     "Plaza_Location": "La Plaza Grande Shopping Center",
     "Phone": "(352) 750-1118",
@@ -4689,23 +4663,22 @@
     "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
     "Job_Link": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---The-Villages/Nurse-Practitioner--NP-_R1071031",
     "Description": "Verified position with CVS - Avenida Central.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Part time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 110910,
-    "Salary_Max": 136310,
-    "Salary_Median": 124930,
-    "Salary_Hourly_Min": 53.32,
-    "Salary_Hourly_Max": 65.53,
-    "Salary_Source": "BLS 2025 (The Villages, FL) \u00b7 Levels.fyi FL",
-    "Salary_Occupation": "Nurse Practitioners (APRN/NP) (SOC 29-1171) \u00b7 Levels.fyi Central FL median: $68,640/yr",
-    "Levels_Fyi_Median": 68640,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 87048,
+    "Salary_Max": 187470,
+    "Salary_Median": 137259,
+    "Salary_Hourly_Min": 41.85,
+    "Salary_Hourly_Max": 90.13,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Staff Pharmacist Full Time",
     "Company": "CVS - Avenida Central",
     "Official_Company": "CVS - Avenida Central",
-    "Estimated_Salary": "$54,220 \u2013 $145,770/yr",
+    "Estimated_Salary": "$60.00 \u2013 $76.00/hr",
     "Location": "FL - The Villages",
     "Plaza_Location": "La Plaza Grande Shopping Center",
     "Phone": "(352) 750-1118",
@@ -4714,17 +4687,16 @@
     "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
     "Job_Link": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---The-Villages/Staff-Pharmacist-FT_R1090173",
     "Description": "Verified position with CVS - Avenida Central.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Full time",
     "TVCS_Qualifying": true,
-    "Salary_Min": 54220,
-    "Salary_Max": 145770,
-    "Salary_Median": 128640,
-    "Salary_Hourly_Min": 26.07,
-    "Salary_Hourly_Max": 70.08,
-    "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
-    "Salary_Occupation": "Pharmacists (SOC 29-1051) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
+    "Salary_Min": 124800,
+    "Salary_Max": 158080,
+    "Salary_Median": 141440,
+    "Salary_Hourly_Min": 60.0,
+    "Salary_Hourly_Max": 76.0,
+    "Salary_Source": "Employer Posted",
+    "Salary_Badge_Type": "posted",
+    "Salary_Occupation": "Directly posted by employer"
   },
   {
     "Job_Title": "Groomer",
@@ -4747,153 +4719,9 @@
     "Salary_Hourly_Min": 16.5,
     "Salary_Hourly_Max": 23.38,
     "Salary_Source": "BLS 2025 \u00b7 The Villages, FL",
+    "Salary_Badge_Type": "benchmark",
     "Salary_Occupation": "Pet Groomers & Care Specialists (SOC 39-9032) \u00b7 25th\u201375th percentile",
-    "Levels_Fyi_Median": null,
-    "Salary_Badge_Type": "benchmark"
-  },
-  {
-    "Job_Title": "Assistant Building Official",
-    "Company": "Sumter County Board of Commissioners",
-    "Official_Company": "Sumter County Board of Commissioners",
-    "Estimated_Salary": "$84,074 \u2013 $109,366/yr",
-    "Location": "The Villages / Sumter County, FL",
-    "Plaza_Location": "Pinellas Plaza",
-    "Phone": "(352) 689-4400",
-    "Category": "CATEGORY IV",
-    "Priority_Tier": 4,
-    "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
-    "Job_Link": "https://www.governmentjobs.com/careers/sumtercountyfl/jobs/5275711/assistant-building-official",
-    "Description": "Public sector position with Sumter County Board of Commissioners.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true,
-    "Salary_Min": 84074,
-    "Salary_Max": 109366,
-    "Salary_Median": 96720,
-    "Salary_Hourly_Min": 40.42,
-    "Salary_Hourly_Max": 52.58,
-    "Salary_Source": "Employer Posted",
-    "Salary_Badge_Type": "posted",
-    "Salary_Occupation": "Directly posted by employer"
-  },
-  {
-    "Job_Title": "Construction and Traffic Inspector",
-    "Company": "Sumter County Board of Commissioners",
-    "Official_Company": "Sumter County Board of Commissioners",
-    "Estimated_Salary": "$49,358 \u2013 $91,811/yr",
-    "Location": "The Villages / Sumter County, FL",
-    "Plaza_Location": "Pinellas Plaza",
-    "Phone": "(352) 689-4400",
-    "Category": "CATEGORY IV",
-    "Priority_Tier": 4,
-    "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
-    "Job_Link": "https://www.governmentjobs.com/careers/sumtercountyfl/jobs/5583669/construction-and-traffic-inspector",
-    "Description": "Public sector position with Sumter County Board of Commissioners.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true,
-    "Salary_Min": 49358,
-    "Salary_Max": 91811,
-    "Salary_Median": 70585,
-    "Salary_Hourly_Min": 23.73,
-    "Salary_Hourly_Max": 44.14,
-    "Salary_Source": "Employer Posted",
-    "Salary_Badge_Type": "posted",
-    "Salary_Occupation": "Directly posted by employer"
-  },
-  {
-    "Job_Title": "Firefighter - EMT",
-    "Company": "Sumter County Board of Commissioners",
-    "Official_Company": "Sumter County Board of Commissioners",
-    "Estimated_Salary": "$55,746 \u2013 $91,981/yr",
-    "Location": "The Villages / Sumter County, FL",
-    "Plaza_Location": "Pinellas Plaza",
-    "Phone": "(352) 689-4400",
-    "Category": "CATEGORY IV",
-    "Priority_Tier": 4,
-    "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
-    "Job_Link": "https://www.governmentjobs.com/careers/sumtercountyfl/jobs/5581401/firefighter-emt",
-    "Description": "Public sector position with Sumter County Board of Commissioners.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true,
-    "Salary_Min": 55746,
-    "Salary_Max": 91981,
-    "Salary_Median": 73863,
-    "Salary_Hourly_Min": 26.8,
-    "Salary_Hourly_Max": 44.22,
-    "Salary_Source": "Employer Posted",
-    "Salary_Badge_Type": "posted",
-    "Salary_Occupation": "Directly posted by employer"
-  },
-  {
-    "Job_Title": "Firefighter - Paramedic",
-    "Company": "Sumter County Board of Commissioners",
-    "Official_Company": "Sumter County Board of Commissioners",
-    "Estimated_Salary": "$67,482 \u2013 $111,345/yr",
-    "Location": "The Villages / Sumter County, FL",
-    "Plaza_Location": "Pinellas Plaza",
-    "Phone": "(352) 689-4400",
-    "Category": "CATEGORY IV",
-    "Priority_Tier": 4,
-    "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
-    "Job_Link": "https://www.governmentjobs.com/careers/sumtercountyfl/jobs/5545741/firefighter-paramedic",
-    "Description": "Public sector position with Sumter County Board of Commissioners.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true,
-    "Salary_Min": 67482,
-    "Salary_Max": 111345,
-    "Salary_Median": 89414,
-    "Salary_Hourly_Min": 32.44,
-    "Salary_Hourly_Max": 53.53,
-    "Salary_Source": "Employer Posted",
-    "Salary_Badge_Type": "posted",
-    "Salary_Occupation": "Directly posted by employer"
-  },
-  {
-    "Job_Title": "Public Safety Telecommunicator",
-    "Company": "Sumter County Board of Commissioners",
-    "Official_Company": "Sumter County Board of Commissioners",
-    "Estimated_Salary": "$34,798 \u2013 $64,730/yr",
-    "Location": "The Villages / Sumter County, FL",
-    "Plaza_Location": "Pinellas Plaza",
-    "Phone": "(352) 689-4400",
-    "Category": "CATEGORY IV",
-    "Priority_Tier": 4,
-    "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
-    "Job_Link": "https://www.governmentjobs.com/careers/sumtercountyfl/jobs/5588410/public-safety-telecommunicator",
-    "Description": "Public sector position with Sumter County Board of Commissioners.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true,
-    "Salary_Min": 34798,
-    "Salary_Max": 64730,
-    "Salary_Median": 49764,
-    "Salary_Hourly_Min": 16.73,
-    "Salary_Hourly_Max": 31.12,
-    "Salary_Source": "Employer Posted",
-    "Salary_Badge_Type": "posted",
-    "Salary_Occupation": "Directly posted by employer"
-  },
-  {
-    "Job_Title": "Veterinarian",
-    "Company": "Sumter County Board of Commissioners",
-    "Official_Company": "Sumter County Board of Commissioners",
-    "Estimated_Salary": "$83,387 \u2013 $155,106/yr",
-    "Location": "The Villages / Sumter County, FL",
-    "Plaza_Location": "Pinellas Plaza",
-    "Phone": "(352) 689-4400",
-    "Category": "CATEGORY IV",
-    "Priority_Tier": 4,
-    "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
-    "Job_Link": "https://www.governmentjobs.com/careers/sumtercountyfl/jobs/5564518/veterinarian",
-    "Description": "Public sector position with Sumter County Board of Commissioners.",
-    "Employment_Type": "Full-Time",
-    "TVCS_Qualifying": true,
-    "Salary_Min": 83387,
-    "Salary_Max": 155106,
-    "Salary_Median": 119246,
-    "Salary_Hourly_Min": 40.09,
-    "Salary_Hourly_Max": 74.57,
-    "Salary_Source": "Employer Posted",
-    "Salary_Badge_Type": "posted",
-    "Salary_Occupation": "Directly posted by employer"
+    "Levels_Fyi_Median": null
   },
   {
     "Job_Title": "GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food and Beverage , Food Service, Starbucks) (T2058)",
@@ -4908,7 +4736,7 @@
     "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
     "Job_Link": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/716-N-US-Highway-441-The-VillagesFL-32159-3194/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2058-_R0000468925-1",
     "Description": "Verified position with Target - Rolling Acres Plaza.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Variable",
     "TVCS_Qualifying": true,
     "Salary_Min": 31200,
     "Salary_Max": 40000,
@@ -4916,9 +4744,9 @@
     "Salary_Hourly_Min": 15.0,
     "Salary_Hourly_Max": 19.23,
     "Salary_Source": "Levels.fyi \u00b7 Target (L4)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Stocking, Fulfillment & Inventory \u00b7 Verified Target L4 median $35,360/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 35360,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 35360
   },
   {
     "Job_Title": "Guest Advocate (Cashier or Front of Store Attendant/Cart Attendant) (T2058)",
@@ -4933,7 +4761,7 @@
     "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
     "Job_Link": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/716-N-US-Highway-441-The-VillagesFL-32159-3194/Guest-Advocate--Cashier-or-Front-of-Store-Attendant-Cart-Attendant---T2058-_R0000468927",
     "Description": "Verified position with Target - Rolling Acres Plaza.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Variable",
     "TVCS_Qualifying": true,
     "Salary_Min": 31200,
     "Salary_Max": 40000,
@@ -4941,9 +4769,9 @@
     "Salary_Hourly_Min": 15.0,
     "Salary_Hourly_Max": 19.23,
     "Salary_Source": "Levels.fyi \u00b7 Target (L4)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Cashiers & Guest Advocates \u00b7 Verified Target L4 median $35,360/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 35360,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 35360
   },
   {
     "Job_Title": "On-Demand: Guest Advocate (Cashier), General Merchandise, Fulfillment, Food and Beverage, Style (T2058)",
@@ -4958,7 +4786,7 @@
     "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
     "Job_Link": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/716-N-US-Highway-441-The-VillagesFL-32159-3194/On-Demand--Guest-Advocate--Cashier---General-Merchandise--Fulfillment--Food-and-Beverage--Style--T2058-_R0000468929",
     "Description": "Verified position with Target - Rolling Acres Plaza.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Variable",
     "TVCS_Qualifying": true,
     "Salary_Min": 31200,
     "Salary_Max": 40000,
@@ -4966,9 +4794,9 @@
     "Salary_Hourly_Min": 15.0,
     "Salary_Hourly_Max": 19.23,
     "Salary_Source": "Levels.fyi \u00b7 Target (L4)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Cashiers & Guest Advocates \u00b7 Verified Target L4 median $35,360/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 35360,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 35360
   },
   {
     "Job_Title": "Specialty Sales (Style, Tech, Beauty) (T2058)",
@@ -4983,7 +4811,7 @@
     "Priority_Label": "Category IV (Approved Vendor - 4th Priority)",
     "Job_Link": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/716-N-US-Highway-441-The-VillagesFL-32159-3194/Specialty-Sales--Style--Tech--Beauty---T2058-_R0000468931",
     "Description": "Verified position with Target - Rolling Acres Plaza.",
-    "Employment_Type": "Full-Time",
+    "Employment_Type": "Variable",
     "TVCS_Qualifying": true,
     "Salary_Min": 31200,
     "Salary_Max": 40000,
@@ -4991,8 +4819,8 @@
     "Salary_Hourly_Min": 15.0,
     "Salary_Hourly_Max": 19.23,
     "Salary_Source": "Levels.fyi \u00b7 Target (L4)",
+    "Salary_Badge_Type": "levels",
     "Salary_Occupation": "Retail Sales Associates \u00b7 Verified Target L4 median $35,360/yr (Levels.fyi)",
-    "Levels_Fyi_Median": 35360,
-    "Salary_Badge_Type": "levels"
+    "Levels_Fyi_Median": 35360
   }
 ]
