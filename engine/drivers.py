@@ -675,6 +675,98 @@ def driver_talentbrew(feed):
     return jobs
 
 
+# 13. Levels.fyi Public Job Board Driver (https://mcp.levels.fyi/ search-jobs)
+def driver_levels_fyi_jobs(feed):
+    jobs = []
+    company = feed['company']
+    company_slug = feed['company_slug']
+    location_slug = feed.get('location_slug', 'wildwood-usa-1')
+    filter_locations = [k.lower() for k in feed.get('filter_locations', ['the villages', 'wildwood', 'lady lake', 'sumter', 'colony branch', 'lake sumter'])]
+
+    try:
+        payload = json.dumps({
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "tools/call",
+            "params": {
+                "name": "search-jobs",
+                "arguments": {
+                    "companySlugs": [company_slug],
+                    "locationSlug": location_slug,
+                    "limit": 25
+                }
+            }
+        }).encode('utf-8')
+        req = urllib.request.Request(
+            "https://mcp.levels.fyi/",
+            data=payload,
+            headers={
+                'Content-Type': 'application/json',
+                'Accept': 'application/json, text/event-stream',
+                'User-Agent': 'tvcs-jobs/2.0'
+            }
+        )
+        with urllib.request.urlopen(req, context=SSL_CTX, timeout=15) as resp:
+            raw = resp.read().decode('utf-8', errors='ignore')
+            data = None
+            for line in raw.splitlines():
+                if line.startswith('data: '):
+                    parsed = json.loads(line[6:])
+                    content = parsed.get('result', {}).get('content', [])
+                    if content:
+                        data = json.loads(content[0].get('text', '{}'))
+                    break
+            if not data:
+                return jobs
+
+            for item in data.get('jobs', []):
+                title = (item.get('title') or '').strip()
+                locs = item.get('locations') or []
+                loc_str = ", ".join(locs) if locs else "The Villages, FL"
+                # Reject non-FL Wildwood (e.g. Wildwood, MO)
+                if ', mo' in loc_str.lower() or 'missouri' in loc_str.lower():
+                    continue
+                check_blob = f"{title} {loc_str}".lower()
+                if filter_locations and not any(k in check_blob for k in filter_locations):
+                    continue
+
+                apply_url = item.get('applyUrl') or item.get('url')
+                if not title or not apply_url:
+                    continue
+
+                job = {
+                    "Job_Title": title,
+                    "Company": company,
+                    "Estimated_Salary": "",
+                    "Location": loc_str,
+                    "Job_Link": apply_url,
+                    "Description": f"Verified active opening with {company} sourced via Levels.fyi.",
+                    "Employment_Type": "Part-Time" if "part-time" in title.lower() or "part time" in title.lower() else "Full-Time"
+                }
+
+                # Capture exact posted pay range from Levels.fyi job posting if present
+                comp = item.get('totalCompensationRange') or item.get('baseSalaryRange')
+                if isinstance(comp, dict) and comp.get('min') and comp.get('max'):
+                    lo, hi = int(round(comp['min'])), int(round(comp['max']))
+                    if 18000 <= lo <= hi <= 950000:
+                        disp = f"${lo:,} – ${hi:,}/yr" if lo != hi else f"${lo:,}/yr"
+                        job.update({
+                            "Estimated_Salary": disp,
+                            "Salary_Min": lo,
+                            "Salary_Max": hi,
+                            "Salary_Median": int(round((lo + hi) / 2)),
+                            "Salary_Hourly_Min": round(lo / 2080.0, 2),
+                            "Salary_Hourly_Max": round(hi / 2080.0, 2),
+                            "Salary_Source": "Employer Posted · Levels.fyi",
+                            "Salary_Badge_Type": "posted",
+                            "Salary_Occupation": "Employer-posted range via Levels.fyi"
+                        })
+                jobs.append(job)
+    except Exception as e:
+        print(f"[Levels.fyi Jobs] Error for {company}: {e}")
+    return jobs
+
+
 PROTOCOL_DISPATCHER = {
     'icims_jibe': driver_icims_jibe,
     'workday_cxs': driver_workday_cxs,
@@ -687,7 +779,8 @@ PROTOCOL_DISPATCHER = {
     'greenhouse': driver_greenhouse,
     'paylocity': driver_paylocity,
     'schema_org': driver_schema_org,
-    'talentbrew': driver_talentbrew
+    'talentbrew': driver_talentbrew,
+    'levels_fyi_jobs': driver_levels_fyi_jobs
 }
 
 

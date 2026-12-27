@@ -586,6 +586,18 @@
             border: 1px solid #86efac;
         }
 
+        .salary-badge.is-levels {
+            color: #5b21b6;
+            background: #f5f3ff;
+            border-color: #ddd6fe;
+        }
+
+        .salary-source-levels {
+            background: #ede9fe;
+            color: #5b21b6;
+            border: 1px solid #c4b5fd;
+        }
+
         .salary-source-market {
             background: #f1f5f9;
             color: #475569;
@@ -2471,12 +2483,12 @@
                             </div>
 
                             <div class="salary-wrap">
-                                <div class="salary-badge ${job.Salary_Badge_Type === 'posted' ? '' : 'is-benchmark'}" title="${escapeAttr(job.Salary_Occupation || 'Verified pay range')}">
+                                <div class="salary-badge ${job.Salary_Badge_Type === 'posted' ? '' : (job.Salary_Badge_Type === 'levels' ? 'is-levels' : 'is-benchmark')}" title="${escapeAttr(job.Salary_Occupation || 'Verified pay range')}">
                                     <i class="fa-solid fa-wallet"></i> ${escapeHtml(job.Estimated_Salary || 'Market Rate')}
                                 </div>
                                 ${job.Salary_Source ? `
-                                    <span class="salary-source-pill ${job.Salary_Badge_Type === 'posted' ? 'salary-source-posted' : 'salary-source-market'}" title="${escapeAttr(job.Salary_Occupation || job.Salary_Source)}">
-                                        <i class="fa-solid ${job.Salary_Badge_Type === 'posted' ? 'fa-circle-check' : 'fa-chart-column'}"></i>
+                                    <span class="salary-source-pill ${job.Salary_Badge_Type === 'posted' ? 'salary-source-posted' : (job.Salary_Badge_Type === 'levels' ? 'salary-source-levels' : 'salary-source-market')}" title="${escapeAttr(job.Salary_Occupation || job.Salary_Source)}">
+                                        <i class="fa-solid ${job.Salary_Badge_Type === 'posted' ? 'fa-circle-check' : (job.Salary_Badge_Type === 'levels' ? 'fa-layer-group' : 'fa-chart-column')}"></i>
                                         ${escapeHtml(job.Salary_Source)}
                                     </span>
                                 ` : ''}

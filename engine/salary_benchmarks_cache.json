@@ -851,6 +851,161 @@
       "year": "2025"
     }
   },
+  "company_levels": {
+    "atandt": {
+      "display": "AT&T",
+      "software-engineer": {
+        "mid": {
+          "level": "L1 Step 2",
+          "max": 145000,
+          "median": 100000,
+          "min": 93000
+        },
+        "senior": {
+          "level": "L2 Step 5",
+          "max": 159000,
+          "median": 150000,
+          "min": 140000
+        }
+      }
+    },
+    "humana": {
+      "display": "Humana",
+      "financial-analyst": {
+        "mid": {
+          "level": "FA 2",
+          "max": 120000,
+          "median": 98637,
+          "min": 77274
+        }
+      },
+      "software-engineer": {
+        "mid": {
+          "level": "SWE 2",
+          "max": 138500,
+          "median": 106000,
+          "min": 97785
+        },
+        "senior": {
+          "level": "Sr SWE",
+          "max": 163836,
+          "median": 136315,
+          "min": 125500
+        }
+      }
+    },
+    "jacobs": {
+      "civil-engineer": {
+        "entry": {
+          "level": "L1",
+          "max": 82000,
+          "median": 75000,
+          "min": 65000
+        },
+        "mid": {
+          "level": "L2",
+          "max": 130000,
+          "median": 95000,
+          "min": 80000
+        },
+        "senior": {
+          "level": "L3",
+          "max": 145000,
+          "median": 100000,
+          "min": 82000
+        },
+        "staff": {
+          "level": "L4",
+          "max": 156000,
+          "median": 125000,
+          "min": 113000
+        }
+      },
+      "display": "Jacobs",
+      "software-engineer": {
+        "entry": {
+          "level": "L1",
+          "max": 110000,
+          "median": 80000,
+          "min": 66000
+        },
+        "mid": {
+          "level": "L2",
+          "max": 115000,
+          "median": 95000,
+          "min": 80000
+        },
+        "senior": {
+          "level": "L3",
+          "max": 175000,
+          "median": 110000,
+          "min": 100000
+        }
+      }
+    },
+    "t-mobile": {
+      "display": "T-Mobile",
+      "retail-associate": {
+        "entry": {
+          "level": "L6",
+          "max": 100000,
+          "median": 75000,
+          "min": 51500
+        }
+      },
+      "sales": {
+        "entry": {
+          "level": "L6",
+          "max": 100000,
+          "median": 75000,
+          "min": 51500
+        },
+        "senior": {
+          "level": "L9",
+          "max": 120000,
+          "median": 95250,
+          "min": 60320
+        }
+      }
+    },
+    "target": {
+      "cashier": {
+        "entry": {
+          "hourly": true,
+          "level": "L4",
+          "max": 40000,
+          "median": 35360,
+          "min": 31200
+        }
+      },
+      "customer-service": {
+        "entry": {
+          "hourly": true,
+          "level": "L4",
+          "max": 40000,
+          "median": 35360,
+          "min": 31200
+        },
+        "lead": {
+          "hourly": false,
+          "level": "L5",
+          "max": 91000,
+          "median": 65000,
+          "min": 65000
+        }
+      },
+      "display": "Target",
+      "retail-associate": {
+        "entry": {
+          "hourly": true,
+          "level": "L4",
+          "max": 40000,
+          "median": 35360,
+          "min": 31200
+        }
+      }
+    }
+  },
   "levels_fyi": {
     "accountant": {
       "central_fl_median": 114500,

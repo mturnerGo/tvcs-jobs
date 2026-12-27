@@ -43,7 +43,7 @@ OCCUPATION_RULES = [
     # --- Healthcare: Physicians & Advanced Practice ---
     (r'\b(cardiologist|endocrinologist|urologist|oncologist|hematologist|physician(?!\s*(?:assistant|relations|billing))|doctor|md\b|do\b)\b',
      '291215', 'Physicians (Primary & Specialty)', 'physician', False),
-    (r'\b(nurse\s+practitioner|aprn|arnp|app\s+oncology|nocturnist\s+nurse|wound\s+care\s+nurse\s+practitioner)\b',
+    (r'\b(nurse\s+practitioner|aprn|arnp|app\s+oncology|app\s*-\s*primary|nocturnist\s+nurse|wound\s+care\s+nurse\s+practitioner)\b',
      '291171', 'Nurse Practitioners (APRN/NP)', 'nurse', False),
     (r'\b(physician\s+assistant|\bpa\s+ii\b|\bpa\s+only\b|aprn/pa|np/pa)\b',
      '291071', 'Physician Assistants', None, False),
@@ -67,7 +67,7 @@ OCCUPATION_RULES = [
      '311131', 'Nursing Assistants & PCTs', None, True),
     (r'\b(home\s+health\s+aides?)\b',
      '311120', 'Home Health Aides', None, True),
-    (r'\b(medical\s+assistants?|cma)\b',
+    (r'\b(medical\s+assistants?|ophthalmic\s+assistant|cma)\b',
      '319092', 'Medical Assistants', None, True),
     (r'\b(phlebotomist)\b',
      '319097', 'Phlebotomists', None, True),
@@ -231,7 +231,7 @@ OCCUPATION_RULES = [
      '399032', 'Recreation & Youth Program Staff', None, True),
     (r'\b(risk\s+generalist|safety\s*&\s*risk|event\s+services)\b',
      '131199', 'Operations, Safety & Event Specialists', None, False),
-    (r'\b(customer\s+service|client\s+support|inbound\s+contacts|patient\s+advocate|patient\s+services|patient\s+service|\bcsr\b)\b',
+    (r'\b(customer\s+service|client\s+support|inbound\s+contacts|patient\s+advocate|patient\s+services|patient\s+service|lobby\s+host|\bcsr\b)\b',
      '434051', 'Customer & Patient Service Reps', 'customer-service', True),
     (r'\b(machine\s+operator|inserter)\b',
      '519199', 'Production & Machine Operators', None, True),
@@ -627,10 +627,62 @@ class SalaryIntelligenceEngine:
             job.update(desc_posted)
             return job
 
-        # Tier 2 & 3: Local BLS OEWS 2025 (Wildwood–The Villages MSA / FL) + Levels.fyi
+        # Tier 2A: Authenticated Company-Specific Levels.fyi Pay Ladders
         soc, occ_label, lv_slug, prefer_hourly = classify_occupation(
             job.get("Job_Title", ""), job.get("Company", "")
         )
+        comp_l = (job.get("Company") or "").lower()
+        title_l = (job.get("Job_Title") or "").lower()
+        company_slug_map = [
+            ("jacobs", "jacobs"),
+            ("target", "target"),
+            ("t-mobile", "t-mobile"),
+            ("humana", "humana"),
+            ("centerwell", "humana"),
+            ("the villages health", "humana"),
+            ("at&t", "atandt"),
+        ]
+        matched_co_slug = next((slug for kw, slug in company_slug_map if kw in comp_l), None)
+        co_levels = self.cache.get("company_levels", {}).get(matched_co_slug) if matched_co_slug else None
+        # For Target stocking/GM/food store team members, map to Target L4 customer-service ladder
+        effective_lv_slug = lv_slug
+        if matched_co_slug == "target" and not effective_lv_slug and any(w in title_l for w in ["gm ", "stocking", "inbound", "fulfillment", "seasonal", "on-demand", "guest"]):
+            effective_lv_slug = "customer-service"
+        if co_levels and effective_lv_slug and effective_lv_slug in co_levels:
+            ladder = co_levels[effective_lv_slug]
+            # Pick appropriate seniority band
+            if any(w in title_l for w in ["sme", "principal", "director", "staff"]) and "staff" in ladder:
+                band = ladder["staff"]
+            elif any(w in title_l for w in ["sr ", "sr.", "senior", "lead"]) and ("senior" in ladder or "lead" in ladder):
+                band = ladder.get("senior") or ladder.get("lead")
+            elif "mid" in ladder and not any(w in title_l for w in ["associate", "entry", "seasonal", "on-demand", "technician"]):
+                band = ladder["mid"]
+            else:
+                band = ladder.get("entry") or ladder.get("mid") or next(iter(ladder.values()))
+
+            lo, med, hi = int(band["min"]), int(band["median"]), int(band["max"])
+            h_lo, h_hi = round(lo / 2080.0, 2), round(hi / 2080.0, 2)
+            if band.get("hourly"):
+                disp = f"${h_lo:,.2f} – ${h_hi:,.2f}/hr (${int(round(lo / 1000))}K–${int(round(hi / 1000))}K/yr)"
+            else:
+                disp = f"${lo:,} – ${hi:,}/yr"
+            co_disp = co_levels.get("display", job.get("Company"))
+            lvl_name = band.get("level", "")
+            job.update({
+                "Estimated_Salary": disp,
+                "Salary_Min": lo,
+                "Salary_Max": hi,
+                "Salary_Median": med,
+                "Salary_Hourly_Min": h_lo,
+                "Salary_Hourly_Max": h_hi,
+                "Salary_Source": f"Levels.fyi · {co_disp} ({lvl_name})",
+                "Salary_Badge_Type": "levels",
+                "Salary_Occupation": f"{occ_label} · Verified {co_disp} {lvl_name} median ${med:,}/yr (Levels.fyi)",
+                "Levels_Fyi_Median": med,
+            })
+            return job
+
+        # Tier 2B & 3: Local BLS OEWS 2025 (Wildwood–The Villages MSA / FL) + Levels.fyi
         bls = self.cache.get("bls", {}).get(soc)
         lv = self.cache.get("levels_fyi", {}).get(lv_slug) if lv_slug else None
 

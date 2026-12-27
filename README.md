@@ -20,10 +20,12 @@ Live Deployment: [https://mturnergo.github.io/tvcs-jobs/](https://mturnergo.gith
      - **Greenhouse Board API** (Toojay's Gourmet Deli — Lake Sumter Landing & Brownwood)
      - **Paylocity State Parser** (Oak & Stone Eastport)
      - **Dayforce HCM Headless Driver** (Down To Earth Landscaping & Golf Operations)
+     - **Levels.fyi Live Jobs Driver** (AdventHealth Middleton/Wildwood, Lake Eye Associates, Humana / CenterWell, Seacoast National Bank)
 2. **100% Pay Range Coverage — Multi-Tier Salary Intelligence (`engine/salary_engine.py`)**:
-   - **Tier 1 (Employer Posted)**: Extracts exact published pay ranges straight from live ATS requisitions (AT&T, CenterWell, City of Wildwood, Sumter County BOCC, Massey Services, VCCDD, Concierge Homecare).
-   - **Tier 2 (U.S. BLS OEWS 2025 — Wildwood–The Villages, FL MSA `48680`)**: Official local 25th–75th percentile hourly & annual wages for 85 exact SOC occupations, with automatic Florida Statewide fallback.
-   - **Tier 3 (Levels.fyi Live MCP Benchmarks)**: Live compensation lookup via `https://mcp.levels.fyi/` for Central Florida (`orlando-daytona-bch-melbrn-area`) across 21+ job families.
+   - **Tier 1 (Employer Posted)**: Extracts exact published pay ranges straight from live ATS requisitions & Levels.fyi job postings (AT&T, CenterWell / Humana, City of Wildwood, Sumter County BOCC, Massey Services, VCCDD, Concierge Homecare).
+   - **Tier 2A (Company-Specific Levels.fyi Ladders)**: Authenticated Levels.fyi company pay bands by level (Jacobs Engineering L1–L4, Target L4–L5, T-Mobile L6–L9, Humana, AT&T).
+   - **Tier 2B (U.S. BLS OEWS 2025 — Wildwood–The Villages, FL MSA `48680`)**: Official local 25th–75th percentile hourly & annual wages for 85 exact SOC occupations, with automatic Florida Statewide fallback.
+   - **Tier 3 (Levels.fyi Central FL Benchmarks)**: Live compensation lookup via `https://mcp.levels.fyi/` for Central Florida (`orlando-daytona-bch-melbrn-area`) across 21+ job families.
    - Includes interactive **Pay Range Filters** (`Employer Posted Pay Only`, `$40K+`, `$60K+`, `$80K+`, `$100K+`) and **Salary Sorting** (`Highest Pay First` / `Lowest Pay First`).
 3. **Universal Autonomous Harvester (HiringCafe-Style Ingestion)**:
    - Evaluates any company website automatically: detects underlying ATS engines, extracts Schema.org `JobPosting` JSON-LD structured data, applies geographic boundary filters for The Villages and surrounding municipalities, and categorizes jobs without custom code.

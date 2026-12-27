@@ -135,6 +135,38 @@
       "base_url": "https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers",
       "search_queries": ["Lady Lake, FL", "The Villages, FL"],
       "filter_keywords": ["the villages", "lady lake", "32159", "rolling acres"]
+    },
+    {
+      "id": "adventhealth_levels_wildwood",
+      "company": "Advent Health (Middleton Location)",
+      "protocol": "levels_fyi_jobs",
+      "company_slug": "adventhealth",
+      "location_slug": "wildwood-usa-1",
+      "filter_locations": ["wildwood, fl", "the villages", "lady lake"]
+    },
+    {
+      "id": "lake_eye_levels_wildwood",
+      "company": "Lake Eye Associates",
+      "protocol": "levels_fyi_jobs",
+      "company_slug": "us-eye",
+      "location_slug": "wildwood-usa-1",
+      "filter_locations": ["wildwood, fl", "the villages", "lake eye"]
+    },
+    {
+      "id": "humana_levels_local",
+      "company": "The Villages Health / CenterWell",
+      "protocol": "levels_fyi_jobs",
+      "company_slug": "humana",
+      "location_slug": "orlando-daytona-bch-melbrn-area",
+      "filter_locations": ["the villages", "lady lake, fl", "wildwood, fl", "sumter county"]
+    },
+    {
+      "id": "seacoast_levels_local",
+      "company": "Seacoast National Bank",
+      "protocol": "levels_fyi_jobs",
+      "company_slug": "seacoast-bank",
+      "location_slug": "florida-usa",
+      "filter_locations": ["the villages, fl", "colony branch", "lake sumter", "wildwood, fl", "lady lake, fl"]
     }
   ]
 }
